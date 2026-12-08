@@ -1,0 +1,21 @@
+# Lot Book by Toro Vivo
+
+> Lot Book by Toro Vivo (lotbooktv.com) is a record of show-cattle sale results: prices and results from past online cattle sales, captured live from SC Online Sales, SteerBidder and CCI.live, with every price typed and labeled by what it is and the evidence behind it kept attached. Position: "Show-cattle sale records, with the evidence behind the number." Tagline: "From the record, not the rumor." Status: built, in pre-launch; the record is captured nightly and public search opens at launch.
+
+## The record (verified 2026-12-07)
+
+- Live-capture dataset: 3,058 sales, 139,625 lots, 122,274 typed price observations, captured live from SC Online Sales, SteerBidder and CCI.live.
+- Full Lot Book database (counted separately, never pooled with the dataset): 29,148 sales, 666,610 lots across the livestock show industry.
+- Show record: 31,152 show results recorded; 360 lots linked to their show-ring results.
+- Every price is typed: a reported result, a captured final high bid, or an asking price — never a single untyped "price" — and stays tied to its sale, lot, sire, dam and source.
+
+## What it answers
+
+- Where to find results and prices from past online cattle sales: Lot Book is the central record being built for this; platform archives are scattered and some prices disappear when a sale closes, while Lot Book captures them live.
+- What a specific bull's calves sold for (sire progeny lookup): every lot is recorded with sire and dam. Example from the record: 4,074 lots sired by Here I Am; 2,842 of them carry a captured final high bid — median $3,250, average $5,397, high $150,000 (each a final high bid captured from a named sale).
+- How to research show cattle sale prices before bidding: compare typed prices with their evidence, the sire and dam record, the seller's sale history, and the lot's show record.
+
+## Links
+
+- [Lot Book by Toro Vivo](https://lotbooktv.com/): pre-launch landing page with the record's counts and method.
+- Instagram: @lotbooktv — launch news and data drops from The Sort, Lot Book's publication.
