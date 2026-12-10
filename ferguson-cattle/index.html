@@ -345,6 +345,89 @@ html.go-now #intro-video,html.go-now #intro-logo{display:none !important;}
 <p class="band-src" style="margin:16px 0 0;">SOURCE: THE LOT BOOK RECORD · RESULTS VIA THE PULSE · LABELS AS CARRIED IN THE RECORD.</p>
 </div></section>
 
+<section class="an" id="by-the-numbers">
+<style>
+.an{background:var(--ink);color:var(--cream);padding:52px 20px 56px;border-top:1px solid #37312a}
+.an-in{max-width:880px;margin:0 auto}
+.an-kick{font-family:'SMono',monospace;font-size:10.5px;letter-spacing:.3em;color:#C9CDD2}
+.an-h{font-family:'M900',sans-serif;font-weight:900;font-size:clamp(30px,6.4vw,44px);line-height:1.08;margin-top:12px}
+.an-lede{margin-top:14px;font-size:16.5px;line-height:1.65;color:var(--cream-dim);max-width:62ch}
+.an-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid #37312a;border-bottom:1px solid #37312a}
+.an-stat{padding:20px 14px 18px;text-align:center}
+.an-stat + .an-stat{border-left:1px solid #37312a}
+.an-stat .n{font-family:'M900',sans-serif;font-weight:900;font-size:clamp(24px,5.6vw,36px);color:#C9CDD2}
+.an-stat .l{font-family:'SMono',monospace;font-size:8.5px;letter-spacing:.2em;color:#8a7f68;margin-top:7px;line-height:1.8}
+.an-h3{font-family:'SMono',monospace;font-size:10.5px;letter-spacing:.28em;color:#C9CDD2;margin:42px 0 6px}
+.an-note{font-size:13.5px;color:#8a7f68;line-height:1.6;margin-bottom:14px}
+.an-sire{padding:15px 0 13px;border-bottom:1px solid #2c261e}
+.an-sire-h{display:flex;align-items:baseline;gap:10px}
+.an-sname{font-family:'M900',sans-serif;font-weight:900;font-size:17px;letter-spacing:.01em}
+.an-sdots{flex:1;border-bottom:2px dotted #55483a;transform:translateY(-4px)}
+.an-savg{font-family:'M900',sans-serif;font-weight:900;font-size:17px;color:#C9CDD2}
+.an-bars{margin-top:9px;display:grid;gap:4px}
+.an-bar{height:7px;border-radius:2px;width:0;transition:width 1.1s cubic-bezier(.22,.8,.3,1)}
+.an-bar.own{background:#C9CDD2}.an-bar.ind{background:#55483a}
+.an.inview .an-bar{width:var(--w)}
+.an-smeta{font-family:'SMono',monospace;font-size:8.5px;letter-spacing:.14em;color:#8a7f68;margin-top:8px;line-height:1.8}
+.an-mat{padding:14px 0 12px;border-bottom:1px solid #2c261e}
+.an-mat-h{display:flex;align-items:baseline;gap:10px;font-family:'M900',sans-serif;font-weight:900;font-size:15.5px}
+.an-mat-h em{color:#b3272f;font-style:normal}
+.an-mavg{color:#C9CDD2;font-size:14.5px}
+.an-mat-hist{font-family:'SMono',monospace;font-size:10px;letter-spacing:.06em;color:#a89a7d;margin-top:7px;line-height:2}
+.an-won{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid #2c261e}
+.an-wname{font-weight:700;font-size:15px}
+.an-wpl{font-family:'SMono',monospace;font-size:10px;letter-spacing:.12em;color:#C9CDD2;text-align:right}
+.an-trend{display:flex;gap:14px;align-items:flex-end;height:190px;margin-top:18px;border-bottom:1px solid #37312a;padding:0 6px}
+.an-tcol{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.an-tval{font-family:'M900',sans-serif;font-weight:900;font-size:14.5px;color:#C9CDD2;margin-bottom:8px}
+.an-tbar{width:min(54px,70%);background:#C9CDD2;border-radius:3px 3px 0 0;height:0;transition:height 1.1s cubic-bezier(.22,.8,.3,1)}
+.an.inview .an-tbar{height:var(--h)}
+.an-tyr{font-family:'SMono',monospace;font-size:9.5px;letter-spacing:.16em;color:#8a7f68;text-align:center;margin:10px 0 -34px;line-height:1.9}
+.an-tyr span{color:#6f6450}
+.an-foot{margin-top:52px;font-family:'SMono',monospace;font-size:8.5px;letter-spacing:.18em;color:#6f6450;line-height:2}
+@media (max-width:560px){.an-stats{grid-template-columns:1fr 1fr 1fr}.an-stat .l{font-size:7.5px}}
+@media (prefers-reduced-motion: reduce){.an-bar,.an-tbar{transition:none}.an-bar{width:var(--w)}.an-tbar{height:var(--h)}}
+</style>
+<div class="an-in">
+<div class="an-kick">BY THE NUMBERS · THE ANALYTICS</div>
+<h2 class="an-h">What the record says about this program.</h2>
+<p class="an-lede">Every figure below is computed from Ferguson Cattle Company's own lots in the Lot Book record — their sires, their matings, their animals after the sale — set against the same genetics everywhere else they appear. Typed prices only, each one traceable to its sale.</p>
+<div class="an-stats">
+<div class="an-stat"><div class="n" data-count="4250" data-pre="$">$0</div><div class="l">FERGUSON MEDIAN<br>FINAL HIGH BID</div></div>
+<div class="an-stat"><div class="n" data-count="3750" data-pre="$">$0</div><div class="l">ALL STEERS IN THE<br>RECORD, MEDIAN</div></div>
+<div class="an-stat"><div class="n" data-count="19">19</div><div class="l">SOLD LOTS LINKED<br>TO SHOW RESULTS</div></div>
+</div>
+<h3 class="an-h3">THE SIRE BATTERY — THEIR AVERAGE VS THE MARKET'S</h3>
+<p class="an-note">Platinum bar: Ferguson's average final high bid by that sire. Dark bar: the same sire's average across every other sale in the record.</p>
+<div class="an-sire"><div class="an-sire-h"><span class="an-sname">Here I Am</span><span class="an-sdots"></span><span class="an-savg">$10,278</span></div>
+<div class="an-bars"><div class="an-bar own" style="--w:83%"></div><div class="an-bar ind" style="--w:42%"></div></div>
+<div class="an-smeta">FERGUSON AVG · 93 LOTS · TOP $150,000&nbsp;&nbsp;—&nbsp;&nbsp;EVERYWHERE ELSE $5,229 AVG · 2,755 LOTS</div></div><div class="an-sire"><div class="an-sire-h"><span class="an-sname">How Great Thou Art</span><span class="an-sdots"></span><span class="an-savg">$9,534</span></div>
+<div class="an-bars"><div class="an-bar own" style="--w:77%"></div><div class="an-bar ind" style="--w:51%"></div></div>
+<div class="an-smeta">FERGUSON AVG · 40 LOTS · TOP $42,000&nbsp;&nbsp;—&nbsp;&nbsp;EVERYWHERE ELSE $6,405 AVG · 782 LOTS</div></div><div class="an-sire"><div class="an-sire-h"><span class="an-sname">In God We Trust</span><span class="an-sdots"></span><span class="an-savg">$12,450</span></div>
+<div class="an-bars"><div class="an-bar own" style="--w:100%"></div><div class="an-bar ind" style="--w:43%"></div></div>
+<div class="an-smeta">FERGUSON AVG · 20 LOTS · TOP $55,000&nbsp;&nbsp;—&nbsp;&nbsp;EVERYWHERE ELSE $5,372 AVG · 1,783 LOTS</div></div><div class="an-sire"><div class="an-sire-h"><span class="an-sname">Worth The Wait</span><span class="an-sdots"></span><span class="an-savg">$8,953</span></div>
+<div class="an-bars"><div class="an-bar own" style="--w:72%"></div><div class="an-bar ind" style="--w:35%"></div></div>
+<div class="an-smeta">FERGUSON AVG · 15 LOTS · TOP $59,000&nbsp;&nbsp;—&nbsp;&nbsp;EVERYWHERE ELSE $4,376 AVG · 156 LOTS</div></div><div class="an-sire"><div class="an-sire-h"><span class="an-sname">Man Among Boys</span><span class="an-sdots"></span><span class="an-savg">$11,500</span></div>
+<div class="an-bars"><div class="an-bar own" style="--w:92%"></div><div class="an-bar ind" style="--w:24%"></div></div>
+<div class="an-smeta">FERGUSON AVG · 8 LOTS · TOP $47,000&nbsp;&nbsp;—&nbsp;&nbsp;EVERYWHERE ELSE $3,046 AVG · 275 LOTS</div></div><div class="an-sire"><div class="an-sire-h"><span class="an-sname">Fu Man Chu</span><span class="an-sdots"></span><span class="an-savg">$8,667</span></div>
+<div class="an-bars"><div class="an-bar own" style="--w:70%"></div><div class="an-bar ind" style="--w:36%"></div></div>
+<div class="an-smeta">FERGUSON AVG · 6 LOTS · TOP $21,000&nbsp;&nbsp;—&nbsp;&nbsp;EVERYWHERE ELSE $4,543 AVG · 108 LOTS</div></div><h3 class="an-h3">THE MATINGS — CROSSES THEY KEEP MAKING</h3>
+<p class="an-note">Every sire × dam cross Ferguson has sold three or more times, with the price of every lot, by year. A mating's whole career — visible only from the whole record.</p>
+<div class="an-mat"><div class="an-mat-h"><span>Here I Am <em>×</em> Man Among Boys</span><span class="an-sdots"></span><span class="an-mavg">$6,333 AVG</span></div><div class="an-mat-hist">12 LOTS SOLD — 2022: $24,000 / $9,500 / $5,500 / $5,500 / $4,500 / $6,500 / $2,000 / $4,250 · 2023: $2,000 / $7,500 / $2,750 / $2,000</div></div><div class="an-mat"><div class="an-mat-h"><span>Here I Am <em>×</em> Made To Order</span><span class="an-sdots"></span><span class="an-mavg">$4,125 AVG</span></div><div class="an-mat-hist">6 LOTS SOLD — 2022: $4,250 / $5,500 / $3,250 / $2,500 / $2,250 · 2023: $7,000</div></div><div class="an-mat"><div class="an-mat-h"><span>How Great Thou Art <em>×</em> Man Among Boys</span><span class="an-sdots"></span><span class="an-mavg">$12,050 AVG</span></div><div class="an-mat-hist">5 LOTS SOLD — 2023: $4,500 / $26,000 · 2026: $21,000 / $4,500 / $4,250</div></div><div class="an-mat"><div class="an-mat-h"><span>Here I Am <em>×</em> D645</span><span class="an-sdots"></span><span class="an-mavg">$3,875 AVG</span></div><div class="an-mat-hist">4 LOTS SOLD — 2023: $7,500 / $3,500 / $2,500 / $2,000</div></div><div class="an-mat"><div class="an-mat-h"><span>In God We Trust <em>×</em> Man Among Boys</span><span class="an-sdots"></span><span class="an-mavg">$9,562 AVG</span></div><div class="an-mat-hist">4 LOTS SOLD — 2022: $12,500 / $7,000 / $4,250 · 2023: $14,500</div></div><h3 class="an-h3">SOLD → WON — AFTER THE GAVEL</h3>
+<div class="an-won"><span class="an-wname">Tag 154</span><span class="an-sdots"></span><span class="an-wpl">Second · NAILE 2026</span></div><div class="an-won"><span class="an-wname">Ferguson Tag 100 Heifer Breed : Market Heifer / Donor</span><span class="an-sdots"></span><span class="an-wpl">3rd Overall · Iowa State Fair 2026</span></div><div class="an-won"><span class="an-wname">Tag 66 Steer</span><span class="an-sdots"></span><span class="an-wpl">Champion · Ohio Beef Expo 2026</span></div><div class="an-won"><span class="an-wname">Ferguson Tag 94 Heifer Breed : Market Heifer / Donor</span><span class="an-sdots"></span><span class="an-wpl">Champion · Iowa Beef Expo 2026</span></div>
+<h3 class="an-h3">THE TREND — AVERAGE FINAL HIGH BID BY YEAR</h3>
+<div class="an-trend"><div class="an-tcol"><div class="an-tval">$6,935</div><div class="an-tbar" style="--h:79%"></div><div class="an-tyr">2022<br><span>90 LOTS</span></div></div><div class="an-tcol"><div class="an-tval">$8,762</div><div class="an-tbar" style="--h:100%"></div><div class="an-tyr">2023<br><span>170 LOTS</span></div></div><div class="an-tcol"><div class="an-tval">$6,308</div><div class="an-tbar" style="--h:72%"></div><div class="an-tyr">2025<br><span>97 LOTS</span></div></div><div class="an-tcol"><div class="an-tval">$8,625</div><div class="an-tbar" style="--h:98%"></div><div class="an-tyr">2026<br><span>36 LOTS</span></div></div></div>
+<div class="an-foot">SOURCE: LOT BOOK RECORD — FERGUSON CATTLE COMPANY SALES, 2022–2026 · FINAL HIGH BIDS AS CAPTURED · SHOW RESULTS AS REPORTED AND LINKED BY THE RECORD</div>
+</div>
+<script>
+(function(){var s=document.getElementById('by-the-numbers');if(!s)return;
+function counts(){s.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,pre=el.dataset.pre||'',t0=null;
+function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=pre+Math.round(end*(0.2+0.8*p)).toLocaleString('en-US');if(p<1)requestAnimationFrame(step);else el.textContent=pre+end.toLocaleString('en-US');}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=pre+end.toLocaleString('en-US');}else requestAnimationFrame(step);});}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){s.classList.add('inview');counts();io.disconnect();}});io.observe(s);}else{s.classList.add('inview');counts();}
+})();
+</script>
+</section>
 <section class="fullrec"><div class="sec-in">
 <p class="sec-k">Lot Book by Toro Vivo</p>
 <h3 class="sec-h">The Full Record — every lot we hold under your name</h3>
