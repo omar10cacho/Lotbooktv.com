@@ -18,7 +18,11 @@
 
 ## Links
 
-- [Lot Book by Toro Vivo](https://lotbooktv.com/): the pre-launch homepage — the record's counts, method, top lots and early access.
+- [Lot Book by Toro Vivo](https://lotbooktv.com/): the pre-launch homepage — the record's counts, the problem, the product, and early access.
+- [The Lots](https://lotbooktv.com/lots): pictured lots from the top of the record, searchable, plus Top of the Market — the biggest typed final high bids.
+- [The Wire](https://lotbooktv.com/wire): the latest captured sales and the latest show results on record, latest first.
+- [The Record](https://lotbooktv.com/record): how prices are captured and typed, what the record can and cannot support, and the System Key (the truth grammar).
+- [The Database](https://lotbooktv.com/database): the full database of the whole livestock show industry, and Sold → Won — lots linked to their show results.
 - [What have Here I Am calves sold for?](https://lotbooktv.com/sort/here-i-am-calves-sold-for): The Sort, Lot Book's publication, answering from the record.
 - [What's a fair price for a show steer this fall?](https://lotbooktv.com/sort/fair-price-show-steer-fall-2026)
 - [Where can I find past online cattle sale results?](https://lotbooktv.com/sort/past-online-cattle-sale-results)
