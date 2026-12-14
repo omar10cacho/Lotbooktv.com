@@ -27,3 +27,11 @@
 - [What's a fair price for a show steer this fall?](https://lotbooktv.com/sort/fair-price-show-steer-fall-2026)
 - [Where can I find past online cattle sale results?](https://lotbooktv.com/sort/past-online-cattle-sale-results)
 - Instagram: @lotbooktv — launch news and data drops from The Sort.
+
+## The record, published as pages (Wave 1, December 2026)
+
+- Record index: https://lotbooktv.com/record/ — species hubs and season hubs
+- How prices are captured and typed (method): https://lotbooktv.com/record/method/
+- Sire pages: https://lotbooktv.com/sires/<species>/<sire>/ — per-sire progeny sale prices (median, average, high) with the price basis and sample size on the page; cattle, pigs, sheep, goats
+- Sale pages: https://lotbooktv.com/sales/<sale>/ — full lot tables with typed prices and provenance
+- Operation pages: https://lotbooktv.com/operations/<operation>/ — public record band (sales, lots, years) per operation
