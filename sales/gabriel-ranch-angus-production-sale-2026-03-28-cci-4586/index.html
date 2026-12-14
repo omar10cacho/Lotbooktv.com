@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Gabriel Ranch Angus Production Sale sale results from the Lot Book record — gross, median and per-lot prices, each typed by kind." />
+<link rel="icon" href="data:," />
+<title>What did lots sell for at Gabriel Ranch Angus Production Sale? | Lot Book by Toro Vivo — show-livestock sale records</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "What did lots sell for at Gabriel Ranch Angus Production Sale?", "description": "Gabriel Ranch Angus Production Sale sale results from the Lot Book record \u2014 gross, median and per-lot prices, each typed by kind.", "isPartOf": {"@type": "WebSite", "name": "Lot Book by Toro Vivo \u2014 show-livestock sale records", "url": "https://lotbooktv.com/"}, "publisher": {"@type": "Organization", "name": "Lot Book by Toro Vivo", "url": "https://lotbooktv.com/"}}</script>
+<style>
+:root{
+  --ink:#121110; --cream:#f3ecdc; --panel:#1e1b17; --panel2:#17140f;
+  --line:#37312a; --plat:#C9CDD2; --red:#b3272f;
+  --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --plat-dim:rgba(201,205,210,.55); --warm:#A99F88;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-size:16px;line-height:1.55}
+a{color:var(--plat)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--plat)}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.92);
+  border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-weight:700;letter-spacing:.12em;
+  font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--plat);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--cream-dim);text-decoration:none;font-size:.8rem;
+  font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+main{padding:44px 0 8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.5vw,3.4rem);
+  line-height:1.08;margin:14px 0 0}
+.lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:64ch;margin:18px 0 0}
+.lede b{color:var(--plat)}
+.rule-red{width:64px;height:3px;background:var(--red);border:0;margin:16px 0 4px}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--plat-dim);
+  color:var(--plat);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.45em .9em;border-radius:999px;
+  background:rgba(18,17,16,.55)}
+section{padding:34px 0 4px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,2.1rem);
+  line-height:1.15;margin:0 0 6px}
+.sec-sub{color:var(--cream-dim);max-width:66ch;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;
+  vertical-align:top}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cream-faint);border-top:0}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tblwrap{border:1px solid var(--line);border-radius:12px;overflow-x:auto;
+  background:var(--panel2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:20px}
+.panel h3{margin:0 0 6px;font-size:.95rem;letter-spacing:.04em}
+.panel p{color:var(--cream-dim);font-size:.92rem;margin:6px 0}
+.statband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--panel2);margin:20px 0 4px}
+.stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--mono);font-weight:700;
+  font-size:clamp(1.2rem,3vw,1.7rem);color:var(--plat);line-height:1.1}
+.stat .l{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cream-dim);margin-top:5px;line-height:1.45}
+@media (max-width:760px){.statband{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}}
+.note{font-size:.84rem;color:var(--cream-faint);margin:10px 2px 0}
+.method{font-size:.9rem;color:var(--cream-dim)}
+.method b{color:var(--cream)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;
+  color:var(--cream-faint);font-size:.84rem}
+footer .fb{font-family:var(--mono);letter-spacing:.1em;color:var(--cream-dim);
+  text-transform:uppercase;font-size:.74rem}
+.crumb{font-family:var(--mono);font-size:.74rem;color:var(--cream-faint);
+  letter-spacing:.06em}
+.crumb a{color:var(--cream-dim)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="/">LOT BOOK <span>BY TORO VIVO</span></a>
+<nav class="topnav"><a href="/record/">Record</a><a href="/record/cattle/">Cattle</a><a href="/record/pigs/">Pigs</a><a href="/record/sheep/">Sheep</a><a href="/record/goats/">Goats</a><a href="/sort/">The Sort</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/record/">Record</a> / <a href="/record/cattle/">Cattle</a> / Sale</p>
+<p class="kicker">Sale record · live capture · Lot Book record</p>
+<h1>Gabriel Ranch Angus Production Sale</h1>
+<hr class="rule-red" />
+<div class="lede">The lots at <b>Gabriel Ranch Angus Production Sale</b> brought <b>$2,731,850</b> across 110 lots with a sale-result price in the Lot Book live-capture record (CCI.live, 2026-03-28), as of 2026-12-13. Gross is the sum of per-lot sale-result prices as typed in the record — final high bid where captured, otherwise the reported result.</div>
+<div class="statband"><div class="stat"><div class="n">Sale gross — as typed in the record</div><div class="l">$2,731,850</div></div><div class="stat"><div class="n">Lots listed / in record</div><div class="l">110 / 110</div></div><div class="stat"><div class="n">Lots with a sale-result price</div><div class="l">110</div></div><div class="stat"><div class="n">Platform</div><div class="l">CCI.live</div></div></div><section><h2>Prices in this sale</h2><div class="tblwrap"><table><thead><tr><th class="">Price kind</th><th class="num">n</th><th class="num">Median</th><th class="num">Average</th><th class="num">High</th></tr></thead><tbody><tr><td>reported result</td><td class="num">110</td><td class="num">$12,000</td><td class="num">$24,835</td><td class="num">$160,000</td></tr></tbody></table></div><p class="note">Statistics are shown only where n ≥ 3.</p></section><section><h2>The lots</h2><div class="tblwrap"><table><thead><tr><th class="">Lot</th><th class="">Title</th><th class="">Sire</th><th class="">Dam</th><th class="num">Price</th><th class="">Price kind</th></tr></thead><tbody><tr><td>1-A</td><td>Gabriel Turning Point 5506</td><td>—</td><td>—</td><td class="num">$160,000</td><td>reported result</td></tr><tr><td>7</td><td>Gabriel Lady 5558</td><td>—</td><td>—</td><td class="num">$160,000</td><td>reported result</td></tr><tr><td>1-C</td><td>Gabriel Rita 6008</td><td>—</td><td>—</td><td class="num">$145,000</td><td>reported result</td></tr><tr><td>1-B</td><td>Gabriel Rita 5642</td><td>—</td><td>—</td><td class="num">$140,000</td><td>reported result</td></tr><tr><td>9</td><td>Gabriel Rita 5025</td><td>—</td><td>—</td><td class="num">$140,000</td><td>reported result</td></tr><tr><td>55</td><td>KF Ruby of Tiffany 4112</td><td>—</td><td>—</td><td class="num">$140,000</td><td>reported result</td></tr><tr><td>12-A</td><td>Gabriel Erica 4503</td><td>—</td><td>—</td><td class="num">$90,000</td><td>reported result</td></tr><tr><td>2</td><td>Gabriel Eclipse 5171</td><td>—</td><td>—</td><td class="num">$55,000</td><td>reported result</td></tr><tr><td>50</td><td>EXAR Rita 4243 with (50A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$55,000</td><td>reported result</td></tr><tr><td>1-E</td><td>Gabriel Rita 5535</td><td>—</td><td>—</td><td class="num">$50,000</td><td>reported result</td></tr><tr><td>31</td><td>Circle G Rita 4025</td><td>—</td><td>—</td><td class="num">$50,000</td><td>reported result</td></tr><tr><td>72</td><td>Circle G Blackcap 3052</td><td>—</td><td>—</td><td class="num">$50,000</td><td>reported result</td></tr><tr><td>30</td><td>Wilks Blackbird 4066</td><td>—</td><td>—</td><td class="num">$47,500</td><td>reported result</td></tr><tr><td>1-F</td><td>Gabriel Rita 5565</td><td>—</td><td>—</td><td class="num">$45,000</td><td>reported result</td></tr><tr><td>12-B</td><td>Gabriel Erica 4524</td><td>—</td><td>—</td><td class="num">$45,000</td><td>reported result</td></tr><tr><td>21</td><td>Gabriel Erica 4508</td><td>—</td><td>—</td><td class="num">$45,000</td><td>reported result</td></tr><tr><td>78</td><td>EZAR Fanny 2380 with (78A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$45,000</td><td>reported result</td></tr><tr><td>8-A</td><td>Gabriel Lass 5817</td><td>—</td><td>—</td><td class="num">$40,000</td><td>reported result</td></tr><tr><td>14-A</td><td>Gabriel Blackbird 4505</td><td>—</td><td>—</td><td class="num">$40,000</td><td>reported result</td></tr><tr><td>41-A</td><td>Gabriel Lawman 5583</td><td>—</td><td>—</td><td class="num">$37,500</td><td>reported result</td></tr><tr><td>54</td><td>Brumfield Lady 3121 with (54A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$35,000</td><td>reported result</td></tr><tr><td>59</td><td>Gabriel Rita 3588 with (59A) Bull Calf</td><td>—</td><td>—</td><td class="num">$35,000</td><td>reported result</td></tr><tr><td>18</td><td>Gabriel Blackcap 4587</td><td>—</td><td>—</td><td class="num">$32,500</td><td>reported result</td></tr><tr><td>74</td><td>PEAK Rita K231 with (74A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$32,500</td><td>reported result</td></tr><tr><td>3-B</td><td>Gabriel Lucy 4655</td><td>—</td><td>—</td><td class="num">$30,000</td><td>reported result</td></tr><tr><td>1-D</td><td>Gabriel Rita 5544</td><td>—</td><td>—</td><td class="num">$27,500</td><td>reported result</td></tr><tr><td>5-A</td><td>Gabriel Rita 6001</td><td>—</td><td>—</td><td class="num">$27,500</td><td>reported result</td></tr><tr><td>6</td><td>Gabriel Blackbird 5593</td><td>—</td><td>—</td><td class="num">$27,500</td><td>reported result</td></tr><tr><td>22-A</td><td>Gabriel Queen 4713</td><td>—</td><td>—</td><td class="num">$26,000</td><td>reported result</td></tr><tr><td>4-B</td><td>Gabriel Rita 5734</td><td>—</td><td>—</td><td class="num">$25,000</td><td>reported result</td></tr><tr><td>48</td><td>Gabriel Blackcap 4080 with (48A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$25,000</td><td>reported result</td></tr><tr><td>19-A</td><td>Gabriel Rita 4817</td><td>—</td><td>—</td><td class="num">$21,000</td><td>reported result</td></tr><tr><td>1-H</td><td>Gabriel Rita 5538</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>37-A</td><td>Gabriel Rita 5532</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>41</td><td>SR Black Miss 2406</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>70</td><td>Gabriel Rita 4011 with (70A) Bull Calf</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>63</td><td>Gabriel Rita 4014 with (63A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$19,000</td><td>reported result</td></tr><tr><td>51</td><td>Gabriel Rita 4204</td><td>—</td><td>—</td><td class="num">$18,000</td><td>reported result</td></tr><tr><td>1-G</td><td>Gabriel Rita 5604</td><td>—</td><td>—</td><td class="num">$17,500</td><td>reported result</td></tr><tr><td>19-C</td><td>Gabriel Rita 4816</td><td>—</td><td>—</td><td class="num">$17,000</td><td>reported result</td></tr><tr><td>65</td><td>HC Erianna 4191 with (65A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$16,000</td><td>reported result</td></tr><tr><td>5-B</td><td>Gabriel Rita 5500</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>11</td><td>RHI G-Wagon 3N14</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>14-B</td><td>Gabriel Blackbird 4506</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>15-B</td><td>Gabriel Rita 4544</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>53</td><td>EPF Rita L1104 with (53A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>37</td><td>Wilks Rita 413</td><td>—</td><td>—</td><td class="num">$14,500</td><td>reported result</td></tr><tr><td>49</td><td>Gabriel Rita 4078 with (49A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$14,000</td><td>reported result</td></tr><tr><td>56</td><td>Gabriel Queenie 3800 with (56A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$14,000</td><td>reported result</td></tr><tr><td>68</td><td>Gabriel Rita 4103 with (68A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$14,000</td><td>reported result</td></tr><tr><td>75</td><td>BNWZ Miss 3190</td><td>—</td><td>—</td><td class="num">$14,000</td><td>reported result</td></tr><tr><td>29</td><td>B I G Winchester 4372 B344</td><td>—</td><td>—</td><td class="num">$13,000</td><td>reported result</td></tr><tr><td>13</td><td>Gabriel Queenie 4630</td><td>—</td><td>—</td><td class="num">$12,500</td><td>reported result</td></tr><tr><td>33-A</td><td>Gabriel Blackbird 5623</td><td>—</td><td>—</td><td class="num">$12,500</td><td>reported result</td></tr><tr><td>62</td><td>Gabriel Lady 3804 with (62A) Bull Calf</td><td>—</td><td>—</td><td class="num">$12,000</td><td>reported result</td></tr><tr><td>73</td><td>DBA Rita 3414 with (73A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$12,000</td><td>reported result</td></tr><tr><td>44</td><td>MBF Capstone Fireball I39 with (44A) Bull Calf</td><td>—</td><td>—</td><td class="num">$11,500</td><td>reported result</td></tr><tr><td>45</td><td>Wilks Queenie 1495 with (45A) Bull Calf</td><td>—</td><td>—</td><td class="num">$11,500</td><td>reported result</td></tr><tr><td>71</td><td>2BarC Renegade 3069 with (71A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$11,500</td><td>reported result</td></tr><tr><td>39-A</td><td>Gabriel Madame Pride 5548</td><td>—</td><td>—</td><td class="num">$11,000</td><td>reported result</td></tr><tr><td>40</td><td>GA Lady 760-2512 with (40A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$10,500</td><td>reported result</td></tr><tr><td>15-A</td><td>Gabriel Rita 4510</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>34</td><td>Gabriel Queenie 3589</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>47</td><td>Brumfield Lady Hometown 1102 with (47A) Bull Calf</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>66</td><td>HC Erianna 4189</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>79</td><td>2 Bar Maverick 1035 with (79A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>80</td><td>SR Blackcap 2631 with (80A) Bull Calf</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>16</td><td>Gabriel Lucy 4514</td><td>—</td><td>—</td><td class="num">$9,500</td><td>reported result</td></tr><tr><td>38</td><td>Gabriel Lady 3578 with (38A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$9,500</td><td>reported result</td></tr><tr><td>46</td><td>Gabriel Lady 3562</td><td>—</td><td>—</td><td class="num">$9,500</td><td>reported result</td></tr><tr><td>46-A</td><td>Gabriel Fault Free 5563</td><td>—</td><td>—</td><td class="num">$9,000</td><td>reported result</td></tr><tr><td>57</td><td>Gabriel Rita 4060</td><td>—</td><td>—</td><td class="num">$9,000</td><td>reported result</td></tr><tr><td>77</td><td>Deer Valley Blackcap 2583 with (77A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$9,000</td><td>reported result</td></tr><tr><td>17</td><td>Gabriel Blackcap 4714</td><td>—</td><td>—</td><td class="num">$8,500</td><td>reported result</td></tr><tr><td>25-B</td><td>Gabriel Blackbird 4552</td><td>—</td><td>—</td><td class="num">$8,500</td><td>reported result</td></tr><tr><td>33</td><td>Vintage Blackbird 2230</td><td>—</td><td>—</td><td class="num">$8,500</td><td>reported result</td></tr><tr><td>42-A</td><td>Gabriel Kingston 5715</td><td>—</td><td>—</td><td class="num">$8,500</td><td>reported result</td></tr><tr><td>52</td><td>Gabriel Treasure 3569 with (52A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$8,500</td><td>reported result</td></tr><tr><td>76</td><td>SR Lady 1910 with (76A) Bull Calf</td><td>—</td><td>—</td><td class="num">$8,500</td><td>reported result</td></tr><tr><td>23</td><td>Gabriel Rita 4556</td><td>—</td><td>—</td><td class="num">$8,000</td><td>reported result</td></tr><tr><td>28</td><td>Gabriel Blackcap 4582</td><td>—</td><td>—</td><td class="num">$8,000</td><td>reported result</td></tr><tr><td>67</td><td>KC Rita 3145 with (67A) Heifer Calf</td><td>—</td><td>—</td><td class="num">$8,000</td><td>reported result</td></tr><tr><td>15-C</td><td>Gabriel Rita 4517</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>19-B</td><td>Gabriel Rita 4815</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>20-A</td><td>Gabriel Fanny 4595</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>20-B</td><td>Gabriel Fanny 4593</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>22-B</td><td>Gabriel Queen 4708</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>24</td><td>Gabriel Lady 4814</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>25-A</td><td>Gabriel Blackbird 4551</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>25-C</td><td>Gabriel Blackbird 4553</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>26</td><td>Gabriel Blackcap Lady 4523</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>27</td><td>Gabriel Erianna 4530</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>32</td><td>Gabriel Lady 3576</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>43</td><td>2 Bar Clarity 1659</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>36</td><td>RHI Henrietta Pride 9L06</td><td>—</td><td>—</td><td class="num">$7,000</td><td>reported result</td></tr><tr><td>42</td><td>KC Fanny 3143</td><td>—</td><td>—</td><td class="num">$7,000</td><td>reported result</td></tr><tr><td>43-A</td><td>Gabriel Kingston 5589</td><td>—</td><td>—</td><td class="num">$7,000</td><td>reported result</td></tr><tr><td>39</td><td>4 Sons Madame Pride 4K30</td><td>—</td><td>—</td><td class="num">$6,500</td><td>reported result</td></tr><tr><td>60</td><td>Gabriel Blackcap 3597 with (60A) Bull Calf</td><td>—</td><td>—</td><td class="num">$6,500</td><td>reported result</td></tr><tr><td>64</td><td>Gabriel Erica 4073</td><td>—</td><td>—</td><td class="num">$6,500</td><td>reported result</td></tr><tr><td>58</td><td>Gabriel Rita 4049 with (58A) Bull Calf</td><td>—</td><td>—</td><td class="num">$6,250</td><td>reported result</td></tr><tr><td>10-B</td><td>2 Units of Semen of RHI Satisfaction 9L19</td><td>—</td><td>—</td><td class="num">$6,200</td><td>reported result</td></tr><tr><td>10-C</td><td>2 Units of Semen of RHI Satisfaction 9L19</td><td>—</td><td>—</td><td class="num">$6,200</td><td>reported result</td></tr><tr><td>10-D</td><td>2 Units of Semen of RHI Satisfaction 9L19</td><td>—</td><td>—</td><td class="num">$6,200</td><td>reported result</td></tr><tr><td>10-A</td><td>2 Units of Semen of RHI Satisfaction 9L19</td><td>—</td><td>—</td><td class="num">$6,000</td><td>reported result</td></tr><tr><td>10-E</td><td>2 Units of Semen of RHI Satisfaction 9L19</td><td>—</td><td>—</td><td class="num">$6,000</td><td>reported result</td></tr><tr><td>35</td><td>Gabriel Queenie 3594</td><td>—</td><td>—</td><td class="num">$6,000</td><td>reported result</td></tr><tr><td>35-A</td><td>Gabriel Queenie 5605</td><td>—</td><td>—</td><td class="num">$4,500</td><td>reported result</td></tr><tr><td>36-A</td><td>Gabriel Henrietta Pride 5590</td><td>—</td><td>—</td><td class="num">$4,500</td><td>reported result</td></tr><tr><td>32-A</td><td>Gabriel Lady 5614</td><td>—</td><td>—</td><td class="num">$3,500</td><td>reported result</td></tr></tbody></table></div></section><section><h2>How this page is counted</h2><div class="panel method"><p><b>Method.</b> This sale was captured live from CCI.live as it ran. Each lot is counted once, at its sale-result price: the final high bid where Lot Book captured one (VERIFIED), otherwise the result as reported (REPORTED). Bids standing at capture, opening bids and asking prices are never counted as results.</p><p><b>Limits.</b> Lots with no price in the record are listed without a price, never as zero.</p></div></section>
+</div></main>
+<footer><div class="wrap">
+<p class="fb">Lot Book by Toro Vivo — show-livestock sale records</p>
+<p>These record pages are the Lot Book record, published page by page with the
+evidence behind every number. The Lot Book search product is built, not yet
+launched — nothing on this page implies a searchable product you can use today.
+Prices are observations from the record, typed by kind, not transactions
+Lot Book took part in.</p>
+<p>Page generated 2026-12-13 from the Lot Book record. Figures are
+recomputed from the record at generation time and carry their stratum and
+basis on the page.</p>
+</div></footer>
+</body>
+</html>

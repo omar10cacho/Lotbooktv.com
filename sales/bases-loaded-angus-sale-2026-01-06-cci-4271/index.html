@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Bases Loaded Angus Sale sale results from the Lot Book record — gross, median and per-lot prices, each typed by kind." />
+<link rel="icon" href="data:," />
+<title>What did lots sell for at Bases Loaded Angus Sale? | Lot Book by Toro Vivo — show-livestock sale records</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "What did lots sell for at Bases Loaded Angus Sale?", "description": "Bases Loaded Angus Sale sale results from the Lot Book record \u2014 gross, median and per-lot prices, each typed by kind.", "isPartOf": {"@type": "WebSite", "name": "Lot Book by Toro Vivo \u2014 show-livestock sale records", "url": "https://lotbooktv.com/"}, "publisher": {"@type": "Organization", "name": "Lot Book by Toro Vivo", "url": "https://lotbooktv.com/"}}</script>
+<style>
+:root{
+  --ink:#121110; --cream:#f3ecdc; --panel:#1e1b17; --panel2:#17140f;
+  --line:#37312a; --plat:#C9CDD2; --red:#b3272f;
+  --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --plat-dim:rgba(201,205,210,.55); --warm:#A99F88;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-size:16px;line-height:1.55}
+a{color:var(--plat)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--plat)}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.92);
+  border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-weight:700;letter-spacing:.12em;
+  font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--plat);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--cream-dim);text-decoration:none;font-size:.8rem;
+  font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+main{padding:44px 0 8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.5vw,3.4rem);
+  line-height:1.08;margin:14px 0 0}
+.lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:64ch;margin:18px 0 0}
+.lede b{color:var(--plat)}
+.rule-red{width:64px;height:3px;background:var(--red);border:0;margin:16px 0 4px}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--plat-dim);
+  color:var(--plat);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.45em .9em;border-radius:999px;
+  background:rgba(18,17,16,.55)}
+section{padding:34px 0 4px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,2.1rem);
+  line-height:1.15;margin:0 0 6px}
+.sec-sub{color:var(--cream-dim);max-width:66ch;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;
+  vertical-align:top}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cream-faint);border-top:0}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tblwrap{border:1px solid var(--line);border-radius:12px;overflow-x:auto;
+  background:var(--panel2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:20px}
+.panel h3{margin:0 0 6px;font-size:.95rem;letter-spacing:.04em}
+.panel p{color:var(--cream-dim);font-size:.92rem;margin:6px 0}
+.statband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--panel2);margin:20px 0 4px}
+.stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--mono);font-weight:700;
+  font-size:clamp(1.2rem,3vw,1.7rem);color:var(--plat);line-height:1.1}
+.stat .l{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cream-dim);margin-top:5px;line-height:1.45}
+@media (max-width:760px){.statband{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}}
+.note{font-size:.84rem;color:var(--cream-faint);margin:10px 2px 0}
+.method{font-size:.9rem;color:var(--cream-dim)}
+.method b{color:var(--cream)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;
+  color:var(--cream-faint);font-size:.84rem}
+footer .fb{font-family:var(--mono);letter-spacing:.1em;color:var(--cream-dim);
+  text-transform:uppercase;font-size:.74rem}
+.crumb{font-family:var(--mono);font-size:.74rem;color:var(--cream-faint);
+  letter-spacing:.06em}
+.crumb a{color:var(--cream-dim)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="/">LOT BOOK <span>BY TORO VIVO</span></a>
+<nav class="topnav"><a href="/record/">Record</a><a href="/record/cattle/">Cattle</a><a href="/record/pigs/">Pigs</a><a href="/record/sheep/">Sheep</a><a href="/record/goats/">Goats</a><a href="/sort/">The Sort</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/record/">Record</a> / <a href="/record/cattle/">Cattle</a> / Sale</p>
+<p class="kicker">Sale record · live capture · Lot Book record</p>
+<h1>Bases Loaded Angus Sale</h1>
+<hr class="rule-red" />
+<div class="lede">The lots at <b>Bases Loaded Angus Sale</b> brought <b>$2,417,250</b> across 64 lots with a sale-result price in the Lot Book live-capture record (CCI.live, 2026-01-06), as of 2026-12-13. Gross is the sum of per-lot sale-result prices as typed in the record — final high bid where captured, otherwise the reported result.</div>
+<div class="statband"><div class="stat"><div class="n">Sale gross — as typed in the record</div><div class="l">$2,417,250</div></div><div class="stat"><div class="n">Lots listed / in record</div><div class="l">64 / 64</div></div><div class="stat"><div class="n">Lots with a sale-result price</div><div class="l">64</div></div><div class="stat"><div class="n">Platform</div><div class="l">CCI.live</div></div></div><section><h2>Prices in this sale</h2><div class="tblwrap"><table><thead><tr><th class="">Price kind</th><th class="num">n</th><th class="num">Median</th><th class="num">Average</th><th class="num">High</th></tr></thead><tbody><tr><td>reported result</td><td class="num">64</td><td class="num">$21,000</td><td class="num">$37,770</td><td class="num">$430,000</td></tr></tbody></table></div><p class="note">Statistics are shown only where n ≥ 3.</p></section><section><h2>The lots</h2><div class="tblwrap"><table><thead><tr><th class="">Lot</th><th class="">Title</th><th class="">Sire</th><th class="">Dam</th><th class="num">Price</th><th class="">Price kind</th></tr></thead><tbody><tr><td>1</td><td>Semen Package on EXAR Anticipation 4836B</td><td>—</td><td>—</td><td class="num">$430,000</td><td>reported result</td></tr><tr><td>28-B</td><td>EPF Primrose Lady M9127</td><td>—</td><td>—</td><td class="num">$105,000</td><td>reported result</td></tr><tr><td>28-A</td><td>EXAR Blackcap 4084</td><td>—</td><td>—</td><td class="num">$100,000</td><td>reported result</td></tr><tr><td>30</td><td>HILLHOUSE SUNBEAM 332 HEIFER PREGNANCY- Due Date: 04-16-2026</td><td>—</td><td>—</td><td class="num">$100,000</td><td>reported result</td></tr><tr><td>3</td><td>EXAR Rita 5103</td><td>—</td><td>—</td><td class="num">$90,000</td><td>reported result</td></tr><tr><td>41</td><td>BNWZ Miss 4189</td><td>—</td><td>—</td><td class="num">$85,000</td><td>reported result</td></tr><tr><td>2</td><td>EXAR Lady 5762</td><td>—</td><td>—</td><td class="num">$80,000</td><td>reported result</td></tr><tr><td>21</td><td>EXAR Rita 5727</td><td>—</td><td>—</td><td class="num">$80,000</td><td>reported result</td></tr><tr><td>54</td><td>EXAR SuperMama 5721</td><td>—</td><td>—</td><td class="num">$60,000</td><td>reported result</td></tr><tr><td>36</td><td>JB CIRCLE F BREAKTHROUGH 926 HEIFER PREGNANCY-  Due 8/15/26.</td><td>—</td><td>—</td><td class="num">$55,000</td><td>reported result</td></tr><tr><td>30-X SP1</td><td>HILLHOUSE SUNBEAM 322 heifer pregnancy- Due Date: 08-29-2026</td><td>—</td><td>—</td><td class="num">$52,500</td><td>reported result</td></tr><tr><td>30-X SP2</td><td>HILLHOUSE SUNBEAM 322 heifer pregnancy- Due Date: 08-29-2026</td><td>—</td><td>—</td><td class="num">$52,500</td><td>reported result</td></tr><tr><td>16-A SP1</td><td>Deer Valley Linda 4753- Bred 12/5/25 to GAR Diligent.</td><td>—</td><td>—</td><td class="num">$47,500</td><td>reported result</td></tr><tr><td>16-A SP2</td><td>Deer Valley Linda 4753- Bred 12/5/25 to GAR Diligent.</td><td>—</td><td>—</td><td class="num">$47,500</td><td>reported result</td></tr><tr><td>39</td><td>KERN RITA 3609 HEIFER PREGNANCY- Due Date: 01-16-2026</td><td>—</td><td>—</td><td class="num">$47,500</td><td>reported result</td></tr><tr><td>32</td><td>HILL TOP 4Cs HOME TOWN 2084 HEIFER PREGNANCY-  Due 8/27/26</td><td>—</td><td>—</td><td class="num">$40,000</td><td>reported result</td></tr><tr><td>53</td><td>WILKS ERIANNA 5K31 HEIFER PREGNANCY- Due Date: 01/28/2026</td><td>—</td><td>—</td><td class="num">$40,000</td><td>reported result</td></tr><tr><td>29</td><td>GA Asti 220-5102</td><td>—</td><td>—</td><td class="num">$38,000</td><td>reported result</td></tr><tr><td>47</td><td>Spruce Mtn Linda 5025</td><td>—</td><td>—</td><td class="num">$37,500</td><td>reported result</td></tr><tr><td>9</td><td>CIRCLE F RITA 0404 HEIFER PREGNANCY-  Due Date: 09-03-2026</td><td>—</td><td>—</td><td class="num">$35,000</td><td>reported result</td></tr><tr><td>23</td><td>GALAXY LADY 453-3006 HEIFER PREGNANCY- Due Date: 03-2026</td><td>—</td><td>—</td><td class="num">$35,000</td><td>reported result</td></tr><tr><td>49</td><td>Spruce Mtn Fanny 5031</td><td>—</td><td>—</td><td class="num">$35,000</td><td>reported result</td></tr><tr><td>8</td><td>BYRD Fanny A100 2084-5625</td><td>—</td><td>—</td><td class="num">$32,500</td><td>reported result</td></tr><tr><td>40</td><td>LENZ BLACKBIRD 1653 HEIFER PREGNANCY- Due Date: 02-21-2026</td><td>—</td><td>—</td><td class="num">$30,000</td><td>reported result</td></tr><tr><td>22</td><td>GABRIEL LADY J088 HEIFER PREGNANCY-  Due Date: 02-03-2026</td><td>—</td><td>—</td><td class="num">$27,500</td><td>reported result</td></tr><tr><td>17</td><td>Deer Valley PCF Rita 2421- Due 8/29/26 to EXAR Bona Fide 2778.</td><td>—</td><td>—</td><td class="num">$25,000</td><td>reported result</td></tr><tr><td>45-A</td><td>RIVERBEND HOME TOWN 2701 HEIFER PREGNANCY- Due Date: 02-26-2026</td><td>—</td><td>—</td><td class="num">$25,000</td><td>reported result</td></tr><tr><td>46</td><td>RKR Lady 5053</td><td>—</td><td>—</td><td class="num">$25,000</td><td>reported result</td></tr><tr><td>26-A</td><td>Genstart Ruby 2304-2512</td><td>—</td><td>—</td><td class="num">$24,000</td><td>reported result</td></tr><tr><td>35</td><td>JB Rita 524</td><td>—</td><td>—</td><td class="num">$24,000</td><td>reported result</td></tr><tr><td>14</td><td>CR Blackcap 2448 ET</td><td>—</td><td>—</td><td class="num">$23,000</td><td>reported result</td></tr><tr><td>10</td><td>CIRCLE F HOME TOWN 1981 HEIFER PREGNANCY- Due Date: 07-29-2026</td><td>—</td><td>—</td><td class="num">$21,000</td><td>reported result</td></tr><tr><td>27</td><td>G3 Linda 5030</td><td>—</td><td>—</td><td class="num">$21,000</td><td>reported result</td></tr><tr><td>34</td><td>Hopson Lass 5078</td><td>—</td><td>—</td><td class="num">$21,000</td><td>reported result</td></tr><tr><td>44</td><td>Pollard Fanny 5001</td><td>—</td><td>—</td><td class="num">$21,000</td><td>reported result</td></tr><tr><td>4</td><td>MBF Lady Exemplar L120- Due 8/28/26 to GAR Grand Slam.</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>5</td><td>AAA RITA 5008 HEIFER PREGNANCY- Due Date: 08-20-2026</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>42</td><td>PEAK RITA M189 HEIFER PREGNANCY-  Due 9/18/26.</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>45-B</td><td>RIVERBEND HOME TOWN 2701 HEIFER PREGNANCY- Due Date: 01-01-2026</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>51</td><td>TMR Linda N583 - Recip dam has been reimplanted with an embryo from the same mating and Turner Meadow will take them home until recip is called safe, then deliver the pair to your farm.</td><td>—</td><td>—</td><td class="num">$20,000</td><td>reported result</td></tr><tr><td>26-B</td><td>Genstart Ruby 2304-2515</td><td>—</td><td>—</td><td class="num">$19,000</td><td>reported result</td></tr><tr><td>31</td><td>HILLHOUSE TRANSCENDENT 72 HEIFER PREGNANCY-  Heifer calf born 12/27/25.</td><td>—</td><td>—</td><td class="num">$18,500</td><td>reported result</td></tr><tr><td>11</td><td>Circle G Blackbird 5036</td><td>—</td><td>—</td><td class="num">$18,000</td><td>reported result</td></tr><tr><td>16-B SP1</td><td>DEER VALLEY LINDA 6095 HEIFER PREGNANCY-  Due Date: 01-02-2026</td><td>—</td><td>—</td><td class="num">$17,500</td><td>reported result</td></tr><tr><td>16-B SP2</td><td>DEER VALLEY LINDA 6095 HEIFER PREGNANCY- Due Date: 01-02-2026</td><td>—</td><td>—</td><td class="num">$17,500</td><td>reported result</td></tr><tr><td>20</td><td>EXAR Rita 5383</td><td>—</td><td>—</td><td class="num">$16,500</td><td>reported result</td></tr><tr><td>6</td><td>Basin Shorita 4706- Bred 12/26/25 to Pollard Hennessey 3920. Turner Meadow will keep until safe and then deliver.</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>24</td><td>GE Forever Lady 5010</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>25</td><td>GE Empress 4675</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>33</td><td>H P C A Rita J35</td><td>—</td><td>—</td><td class="num">$15,000</td><td>reported result</td></tr><tr><td>18</td><td>Deer Valley Rita 4914- Bred 12/5/25 to GAR Diligent.</td><td>—</td><td>—</td><td class="num">$12,000</td><td>reported result</td></tr><tr><td>38-A</td><td>JENKINS LADY 5604-921 HEIFER PREGNANCY- Due Date: 08-20-2026</td><td>—</td><td>—</td><td class="num">$12,000</td><td>reported result</td></tr><tr><td>48</td><td>Spruce Mtn Lucy 5007</td><td>—</td><td>—</td><td class="num">$12,000</td><td>reported result</td></tr><tr><td>50</td><td>SCA GFC Whitney 2515-5112</td><td>—</td><td>—</td><td class="num">$12,000</td><td>reported result</td></tr><tr><td>38-B</td><td>JENKINS ERIANNA 6123 HEIFER PREGNANCY- Due Date: 08-19-2026</td><td>—</td><td>—</td><td class="num">$11,250</td><td>reported result</td></tr><tr><td>A</td><td>AAA BLACKBIRD 3051 HEIFER PREGNANCY- Fund the Future Donation</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>19</td><td>DBA Elba 4004</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>43</td><td>Pine Tree Gammer 4747</td><td>—</td><td>—</td><td class="num">$10,000</td><td>reported result</td></tr><tr><td>7</td><td>BLACKSTONE BLACKCAP 2210 HEIFER PREGNANCY-  Due Date: 01-28-2026</td><td>—</td><td>—</td><td class="num">$9,000</td><td>reported result</td></tr><tr><td>13</td><td>Cunningham Lady 2517</td><td>—</td><td>—</td><td class="num">$8,000</td><td>reported result</td></tr><tr><td>37</td><td>JA Eva 5058</td><td>—</td><td>—</td><td class="num">$8,000</td><td>reported result</td></tr><tr><td>52</td><td>Valley Oaks Miss Annie 4175</td><td>—</td><td>—</td><td class="num">$8,000</td><td>reported result</td></tr><tr><td>12</td><td>CCR Miss Blackfoot 0819 4102 - Bred 12/26/25 to True Balance.</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr><tr><td>15</td><td>CR Blackcap 2546</td><td>—</td><td>—</td><td class="num">$7,500</td><td>reported result</td></tr></tbody></table></div></section><section><h2>How this page is counted</h2><div class="panel method"><p><b>Method.</b> This sale was captured live from CCI.live as it ran. Each lot is counted once, at its sale-result price: the final high bid where Lot Book captured one (VERIFIED), otherwise the result as reported (REPORTED). Bids standing at capture, opening bids and asking prices are never counted as results.</p><p><b>Limits.</b> Lots with no price in the record are listed without a price, never as zero.</p></div></section>
+</div></main>
+<footer><div class="wrap">
+<p class="fb">Lot Book by Toro Vivo — show-livestock sale records</p>
+<p>These record pages are the Lot Book record, published page by page with the
+evidence behind every number. The Lot Book search product is built, not yet
+launched — nothing on this page implies a searchable product you can use today.
+Prices are observations from the record, typed by kind, not transactions
+Lot Book took part in.</p>
+<p>Page generated 2026-12-13 from the Lot Book record. Figures are
+recomputed from the record at generation time and carry their stratum and
+basis on the page.</p>
+</div></footer>
+</body>
+</html>
