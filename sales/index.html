@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="The 100 largest sales in the Lot Book record, with full lot tables." />
+<link rel="icon" href="data:," />
+<title>Sale record pages | Lot Book by Toro Vivo — show-livestock sale records</title>
+<style>
+:root{
+  --ink:#121110; --cream:#f3ecdc; --panel:#1e1b17; --panel2:#17140f;
+  --line:#37312a; --plat:#C9CDD2; --red:#b3272f;
+  --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --plat-dim:rgba(201,205,210,.55); --warm:#A99F88;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-size:16px;line-height:1.55}
+a{color:var(--plat)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--plat)}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.92);
+  border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-weight:700;letter-spacing:.12em;
+  font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--plat);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--cream-dim);text-decoration:none;font-size:.8rem;
+  font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+main{padding:44px 0 8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.5vw,3.4rem);
+  line-height:1.08;margin:14px 0 0}
+.lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:64ch;margin:18px 0 0}
+.lede b{color:var(--plat)}
+.rule-red{width:64px;height:3px;background:var(--red);border:0;margin:16px 0 4px}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--plat-dim);
+  color:var(--plat);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.45em .9em;border-radius:999px;
+  background:rgba(18,17,16,.55)}
+section{padding:34px 0 4px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,2.1rem);
+  line-height:1.15;margin:0 0 6px}
+.sec-sub{color:var(--cream-dim);max-width:66ch;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;
+  vertical-align:top}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cream-faint);border-top:0}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tblwrap{border:1px solid var(--line);border-radius:12px;overflow-x:auto;
+  background:var(--panel2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:20px}
+.panel h3{margin:0 0 6px;font-size:.95rem;letter-spacing:.04em}
+.panel p{color:var(--cream-dim);font-size:.92rem;margin:6px 0}
+.statband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--panel2);margin:20px 0 4px}
+.stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--mono);font-weight:700;
+  font-size:clamp(1.2rem,3vw,1.7rem);color:var(--plat);line-height:1.1}
+.stat .l{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cream-dim);margin-top:5px;line-height:1.45}
+@media (max-width:760px){.statband{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}}
+.note{font-size:.84rem;color:var(--cream-faint);margin:10px 2px 0}
+.method{font-size:.9rem;color:var(--cream-dim)}
+.method b{color:var(--cream)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;
+  color:var(--cream-faint);font-size:.84rem}
+footer .fb{font-family:var(--mono);letter-spacing:.1em;color:var(--cream-dim);
+  text-transform:uppercase;font-size:.74rem}
+.crumb{font-family:var(--mono);font-size:.74rem;color:var(--cream-faint);
+  letter-spacing:.06em}
+.crumb a{color:var(--cream-dim)}
+</style>
+</head>
+<body>
+<p class="kicker"><a href="/">Lot Book</a> · <a href="/record/">The Record</a> · <a href="/search/">Search</a> · <a href="/sires/">Sires</a> · <a href="/sales/">Sales</a> · <a href="/operations/">Operations</a></p>
+<h1>Sale record pages</h1>
+<h2>Top sales in the record (100)</h2>
+<p><a href="/sales/2-bar-angus-sale-2026-03-18-cci-4515/">2 Bar Angus Sale</a> <small>· 120 lots · gross $1,593,900</small></p>
+<p><a href="/sales/2014-green-valley-cattle-primetime-0106/">2014 Green Valley Cattle</a> <small>· 391 lots · gross $1,574,985</small></p>
+<p><a href="/sales/64th-stevenson-angus-bull-female-sale-2024-12-03-cci-3288/">64th Stevenson Angus Bull &amp; Female Sale</a> <small>· 287 lots · gross $2,299,000</small></p>
+<p><a href="/sales/65th-stevenson-angus-bull-sale-2025-12-02-cci-4171/">65th Stevenson Angus Bull Sale</a> <small>· 254 lots · gross $2,752,250</small></p>
+<p><a href="/sales/9-peaks-angus-ranch-2026-10-13-cci-5071/">9 Peaks Angus Ranch</a> <small>· 129 lots · gross $1,615,500</small></p>
+<p><a href="/sales/baker-angus-advantage-bull-sale-2026-02-28-cci-4420/">Baker Angus Advantage Bull Sale</a> <small>· 150 lots · gross $1,508,250</small></p>
+<p><a href="/sales/barnett-angus-ranches-production-sale-2026-11-07-cci-5122/">Barnett Angus Ranches Production Sale</a> <small>· 232 lots · gross $2,539,300</small></p>
+<p><a href="/sales/barnett-angus-ranches-production-sale-2025-11-01-cci-4073/">Barnett Angus Ranches Production Sale</a> <small>· 185 lots · gross $2,166,750</small></p>
+<p><a href="/sales/bases-loaded-angus-sale-2026-01-06-cci-4271/">Bases Loaded Angus Sale</a> <small>· 64 lots · gross $2,417,250</small></p>
+<p><a href="/sales/bases-loaded-angus-sale-2025-01-07-cci-3375/">Bases Loaded Angus Sale</a> <small>· 57 lots · gross $1,642,000</small></p>
+<p><a href="/sales/bases-loaded-angus-sale-2024-2024-01-02-cci-2592/">Bases Loaded Angus Sale 2024</a> <small>· 60 lots · gross $1,836,000</small></p>
+<p><a href="/sales/bases-loaded-elite-angus-sale-2022-2022-01-04-cci-1148/">Bases Loaded Elite Angus Sale 2022</a> <small>· 59 lots · gross $1,558,000</small></p>
+<p><a href="/sales/basin-angus-ranch-a-lasting-legacy-female-sale-2026-10-17-cci-5040/">BASIN Angus Ranch &quot;A Lasting Legacy&quot; Female Sale</a> <small>· 102 lots · gross $2,989,500</small></p>
+<p><a href="/sales/basin-angus-ranch-a-lasting-legacy-female-sale-2025-10-18-cci-3990/">BASIN Angus Ranch &quot;A Lasting Legacy&quot; Female Sale</a> <small>· 110 lots · gross $1,488,000</small></p>
+<p><a href="/sales/basin-angus-ranch-a-lasting-legacy-female-sale-2024-10-19-cci-3127/">BASIN Angus Ranch &quot;A Lasting Legacy&quot; Female Sale</a> <small>· 108 lots · gross $1,477,175</small></p>
+<p><a href="/sales/black-hereford-ranch-cream-of-the-crop-2026-06-13-cci-4800/">Black Hereford Ranch Cream of The Crop</a> <small>· 417 lots · gross $2,877,790</small></p>
+<p><a href="/sales/black-hereford-ranch-cream-of-the-crop-2025-06-13-cci-3797/">Black Hereford Ranch Cream of The Crop</a> <small>· 390 lots · gross $2,368,920</small></p>
+<p><a href="/sales/black-hereford-ranch-cream-of-the-crop-2024-06-08-cci-2979/">Black Hereford Ranch Cream of The Crop</a> <small>· 330 lots · gross $2,093,735</small></p>
+<p><a href="/sales/branch-view-angus-2026-04-11-cci-4636/">Branch View Angus</a> <small>· 220 lots · gross $2,076,100</small></p>
+<p><a href="/sales/brumfield-angus-farms-2026-10-16-cci-5035/">Brumfield Angus Farms</a> <small>· 48 lots · gross $1,971,750</small></p>
+<p><a href="/sales/byrd-cattle-co-angus-sale-2023-2023-09-01-cci-2270/">Byrd Cattle Co. Angus Sale 2023</a> <small>· 172 lots · gross $1,707,000</small></p>
+<p><a href="/sales/byrd-cattle-co-angus-sale-2024-2024-09-06-cci-3055/">Byrd Cattle Co. Angus Sale 2024</a> <small>· 156 lots · gross $2,246,200</small></p>
+<p><a href="/sales/circle-f-angus-female-sale-2025-10-04-cci-3972/">Circle F Angus Female Sale</a> <small>· 90 lots · gross $3,598,000</small></p>
+<p><a href="/sales/circle-f-farms-angus-sale-2026-10-03-cci-5010/">Circle F Farms Angus Sale</a> <small>· 92 lots · gross $2,872,900</small></p>
+<p><a href="/sales/combined-forces-2026-12-11-cci-5172/">Combined Forces</a> <small>· 159 lots · gross $1,529,150</small></p>
+<p><a href="/sales/conley-cattle-angus-fall-production-sale-2023-2023-09-16-cci-2285/">Conley Cattle Angus Fall Production Sale 2023</a> <small>· 226 lots · gross $2,562,150</small></p>
+<p><a href="/sales/conley-cattle-angus-sale-2022-2022-09-17-cci-1506/">Conley Cattle Angus Sale 2022</a> <small>· 110 lots · gross $1,483,400</small></p>
+<p><a href="/sales/cox-ranch-angus-production-sale-2026-10-21-cci-5049/">Cox Ranch Angus Production Sale</a> <small>· 114 lots · gross $1,595,900</small></p>
+<p><a href="/sales/dalebanks-angus-sale-2025-11-22-cci-4139/">Dalebanks Angus Sale</a> <small>· 154 lots · gross $1,983,500</small></p>
+<p><a href="/sales/deep-creek-angus-ranch-27th-annual-bull-sale-2026-02-24-cci-4411/">Deep Creek Angus Ranch 27th Annual Bull Sale</a> <small>· 92 lots · gross $2,350,400</small></p>
+<p><a href="/sales/doris-cattle-9-24-26-2026-09-24-sb-11098/">DORIS CATTLE 9/24/26</a> <small>· 79 lots · gross $1,540,320</small></p>
+<p><a href="/sales/double-barrel-angus-2026-09-26-cci-4992/">Double Barrel Angus</a> <small>· 99 lots · gross $2,011,000</small></p>
+<p><a href="/sales/double-barrel-angus-inaugural-production-sale-2023-2023-09-23-cci-2308/">Double Barrel Angus Inaugural Production Sale 2023</a> <small>· 110 lots · gross $2,037,500</small></p>
+<p><a href="/sales/double-barrel-angus-production-sale-2024-09-28-cci-3103/">Double Barrel Angus Production Sale</a> <small>· 128 lots · gross $2,100,550</small></p>
+<p><a href="/sales/double-barrel-angus-production-sale-2025-09-27-cci-3956/">Double Barrel Angus Production Sale</a> <small>· 97 lots · gross $1,897,750</small></p>
+<p><a href="/sales/dunipace-angus-ranch-parnell-family-bar-kj-angus-bull-sa-2026-09-05-cci-5337/">Dunipace Angus Ranch (Parnell Family) &amp; Bar KJ Angus Bull Sale</a> <small>· 136 lots · gross $1,614,500</small></p>
+<p><a href="/sales/dunipace-angus-ranch-parnell-family-2025-09-06-cci-3913/">Dunipace Angus Ranch Parnell Family</a> <small>· 141 lots · gross $1,658,500</small></p>
+<p><a href="/sales/ez-angus-ranch-female-sale-2023-2023-10-07-cci-2377/">EZ Angus Ranch Female Sale 2023</a> <small>· 114 lots · gross $1,682,500</small></p>
+<p><a href="/sales/ez-angus-ranch-sale-2022-2022-10-08-cci-1560/">EZ Angus Ranch Sale 2022</a> <small>· 101 lots · gross $1,691,250</small></p>
+<p><a href="/sales/ez-angus-ranch-total-female-dispersal-2024-10-13-cci-3201/">EZ Angus Ranch Total Female Dispersal</a> <small>· 366 lots · gross $3,105,000</small></p>
+<p><a href="/sales/gabriel-ranch-angus-production-sale-2026-03-28-cci-4586/">Gabriel Ranch Angus Production Sale</a> <small>· 110 lots · gross $2,731,850</small></p>
+<p><a href="/sales/gabriel-ranch-angus-production-sale-2025-03-22-cci-3592/">Gabriel Ranch Angus Production Sale</a> <small>· 106 lots · gross $1,624,250</small></p>
+<p><a href="/sales/grand-hills-charolais-dispersal-2020-2020-10-03-cci-479/">Grand Hills Charolais Dispersal 2020</a> <small>· 390 lots · gross $1,663,759</small></p>
+<p><a href="/sales/gutwein-angus-female-sale-2026-09-12-cci-5350/">Gutwein Angus Female Sale</a> <small>· 81 lots · gross $1,798,750</small></p>
+<p><a href="/sales/hartman-cattle-co-simmental-bull-sale-2023-2023-02-05-cci-1780/">Hartman Cattle Co. Simmental Bull Sale 2023</a> <small>· 57 lots · gross $1,766,250</small></p>
+<p><a href="/sales/high-roller-angus-complete-dispersal-sale-2022-2022-06-09-cci-1442/">High Roller Angus Complete Dispersal Sale 2022</a> <small>· 706 lots · gross $2,747,960</small></p>
+<p><a href="/sales/hill-top-four-c-s-angus-annual-production-sale-2026-09-26-cci-5416/">Hill Top Four C&#x27;s Angus Annual Production Sale</a> <small>· 78 lots · gross $1,677,250</small></p>
+<p><a href="/sales/hinkle-s-angus-spring-production-sale-2026-03-16-cci-4463/">Hinkle&#x27;s Angus Spring Production Sale</a> <small>· 185 lots · gross $2,528,500</small></p>
+<p><a href="/sales/hinkle-s-angus-spring-production-sale-2025-03-17-cci-3559/">Hinkle&#x27;s Angus Spring Production Sale</a> <small>· 193 lots · gross $1,775,750</small></p>
+<p><a href="/sales/hinkle-s-prime-cut-angus-2026-10-19-cci-5047/">Hinkle&#x27;s Prime Cut Angus</a> <small>· 141 lots · gross $2,471,000</small></p>
+<p><a href="/sales/hinkle-s-prime-cut-angus-2025-10-20-cci-4036/">Hinkle&#x27;s Prime Cut Angus</a> <small>· 147 lots · gross $2,063,500</small></p>
+<p><a href="/sales/hopson-angus-production-sale-2026-09-20-cci-4982/">Hopson Angus Production Sale</a> <small>· 101 lots · gross $2,451,499</small></p>
+<p><a href="/sales/hopson-angus-production-sale-2025-09-21-cci-3948/">Hopson Angus Production Sale</a> <small>· 96 lots · gross $1,964,750</small></p>
+<p><a href="/sales/jb-farms-angus-2026-08-15-cci-5283/">JB Farms Angus</a> <small>· 52 lots · gross $1,845,500</small></p>
+<p><a href="/sales/jones-show-cattle-high-standards-2026-11-06-cci-5089/">Jones Show Cattle - High Standards</a> <small>· 117 lots · gross $1,968,000</small></p>
+<p><a href="/sales/jones-show-cattle-sale-2022-2022-11-05-cci-1629/">Jones Show Cattle Sale 2022</a> <small>· 125 lots · gross $1,534,700</small></p>
+<p><a href="/sales/king-of-the-hill-pig-sale-2022-2022-10-01-cci-noncattle-0070/">King of The Hill Pig Sale 2022</a> <small>· 178 lots · gross $1,771,200</small></p>
+<p><a href="/sales/kings-of-the-hill-pig-sale-1-sale-2023-2023-09-08-cci-noncattle-0103/">Kings of the Hill Pig Sale #1 Sale 2023</a> <small>· 186 lots · gross $1,774,050</small></p>
+<p><a href="/sales/linz-heritage-angus-production-sale-2026-09-18-cci-5398/">Linz Heritage Angus Production Sale</a> <small>· 102 lots · gross $2,027,150</small></p>
+<p><a href="/sales/mccurry-angus-bull-sale-2026-03-12-cci-4519/">McCurry Angus Bull Sale</a> <small>· 151 lots · gross $1,557,000</small></p>
+<p><a href="/sales/montana-performance-bull-co-op-with-basin-angus-2026-03-20-cci-4513/">Montana Performance Bull Co-op with Basin Angus</a> <small>· 284 lots · gross $3,355,250</small></p>
+<p><a href="/sales/montana-performance-bull-co-op-with-basin-angus-2025-03-21-cci-3545/">Montana Performance Bull Co-op with Basin Angus</a> <small>· 254 lots · gross $2,612,250</small></p>
+<p><a href="/sales/montana-performance-bull-co-op-with-basin-angus-sale-202-2023-03-17-cci-1993/">Montana Performance Bull Co-op with Basin Angus Sale 2023</a> <small>· 200 lots · gross $1,468,750</small></p>
+<p><a href="/sales/national-finals-angus-sale-2025-12-09-cci-4208/">National Finals Angus Sale</a> <small>· 106 lots · gross $2,847,800</small></p>
+<p><a href="/sales/national-finals-angus-sale-2024-12-10-cci-3319/">National Finals Angus Sale</a> <small>· 87 lots · gross $2,126,100</small></p>
+<p><a href="/sales/night-of-stars-gilt-sale-2024-2024-03-19-cci-noncattle-0131/">Night of Stars Gilt Sale 2024</a> <small>· 130 lots · gross $1,610,750</small></p>
+<p><a href="/sales/perfect-timing-pig-sale-2026-10-24-cci-noncattle-0313/">Perfect Timing Pig Sale</a> <small>· 332 lots · gross $2,840,800</small></p>
+<p><a href="/sales/perfect-timing-pig-sale-2025-10-24-cci-noncattle-0232/">Perfect Timing Pig Sale</a> <small>· 348 lots · gross $2,762,050</small></p>
+<p><a href="/sales/perfect-timing-pig-sale-2024-10-25-cci-noncattle-0167/">Perfect Timing Pig Sale</a> <small>· 340 lots · gross $2,507,750</small></p>
+<p><a href="/sales/perfect-timing-pig-sale-2021-2021-10-23-cci-noncattle-0042/">Perfect Timing Pig Sale 2021</a> <small>· 315 lots · gross $1,864,100</small></p>
+<p><a href="/sales/perfect-timing-pig-sale-2022-2022-10-22-cci-noncattle-0073/">Perfect Timing Pig Sale 2022</a> <small>· 315 lots · gross $2,297,400</small></p>
+<p><a href="/sales/perfect-timing-pig-sale-2023-2023-10-21-cci-noncattle-0114/">Perfect Timing Pig Sale 2023</a> <small>· 384 lots · gross $2,492,700</small></p>
+<p><a href="/sales/quartermaster-creek-angus-sale-2025-02-26-cci-3454/">Quartermaster Creek Angus Sale</a> <small>· 152 lots · gross $1,797,500</small></p>
+<p><a href="/sales/rhoades-ranch-angus-genetics-production-sale-2025-09-06-cci-3879/">Rhoades Ranch Angus Genetics Production Sale</a> <small>· 139 lots · gross $1,529,650</small></p>
+<p><a href="/sales/rosebud-cattle-company-major-league-female-sale-ks-2026-10-28-sc-48210/">Rosebud Cattle Company Major League Female Sale - KS</a> <small>· 111 lots · gross $1,586,337</small></p>
+<p><a href="/sales/schaeffer-show-cattle-elite-female-sale-2026-09-12-cci-5251/">Schaeffer Show Cattle Elite Female Sale</a> <small>· 61 lots · gross $3,417,850</small></p>
+<p><a href="/sales/sitz-angus-female-sale-2021-2021-10-08-cci-978/">Sitz Angus Female Sale 2021</a> <small>· 128 lots · gross $1,942,750</small></p>
+<p><a href="/sales/smith-valley-angus-2026-10-09-cci-5021/">Smith Valley Angus</a> <small>· 56 lots · gross $1,682,000</small></p>
+<p><a href="/sales/southern-synergy-angus-2025-04-12-cci-3669/">Southern Synergy Angus</a> <small>· 159 lots · gross $1,970,500</small></p>
+<p><a href="/sales/southern-synergy-angus-production-sale-2026-04-11-cci-4630/">Southern Synergy Angus Production Sale</a> <small>· 137 lots · gross $1,981,500</small></p>
+<p><a href="/sales/spring-cove-ranch-angus-bull-female-sale-2026-03-09-cci-4478/">Spring Cove Ranch Angus Bull &amp; Female Sale</a> <small>· 245 lots · gross $3,028,300</small></p>
+<p><a href="/sales/springfield-farms-angus-complete-dispersal-sale-2025-05-03-cci-3742/">Springfield Farms Angus Complete Dispersal Sale</a> <small>· 426 lots · gross $1,631,396</small></p>
+<p><a href="/sales/spruce-mountain-angus-2020-2020-08-08-cci-422/">Spruce Mountain Angus 2020</a> <small>· 97 lots · gross $2,387,000</small></p>
+<p><a href="/sales/spruce-mountain-angus-female-sale-2023-2023-08-12-cci-2222/">Spruce Mountain Angus Female Sale 2023</a> <small>· 125 lots · gross $3,241,650</small></p>
+<p><a href="/sales/stevenson-angus-ranch-annual-spring-sale-2026-03-01-cci-4423/">Stevenson Angus Ranch Annual Spring Sale</a> <small>· 181 lots · gross $2,475,500</small></p>
+<p><a href="/sales/stevenson-angus-ranch-annual-spring-sale-2025-03-02-cci-3471/">Stevenson Angus Ranch Annual Spring Sale</a> <small>· 185 lots · gross $1,735,900</small></p>
+<p><a href="/sales/stevenson-angus-sale-2023-2023-11-28-cci-2547/">Stevenson Angus Sale 2023</a> <small>· 403 lots · gross $2,358,300</small></p>
+<p><a href="/sales/tehama-angus-51st-annual-generations-of-performance-bull-2025-09-12-cci-3900/">Tehama Angus 51st Annual Generations of Performance Bull Sale</a> <small>· 167 lots · gross $1,932,500</small></p>
+<p><a href="/sales/tehama-angus-52nd-annual-generations-of-performance-bull-2026-09-11-cci-5338/">Tehama Angus 52nd Annual Generations of Performance Bull Sale</a> <small>· 164 lots · gross $2,747,400</small></p>
+<p><a href="/sales/texas-angus-assn-spring-roundup-2026-04-11-cci-4629/">Texas Angus Assn Spring Roundup</a> <small>· 125 lots · gross $1,610,600</small></p>
+<p><a href="/sales/the-established-pig-sale-2026-08-21-cci-noncattle-0297/">The Established Pig Sale</a> <small>· 190 lots · gross $1,554,300</small></p>
+<p><a href="/sales/vintage-angus-ranch-carcass-maker-bull-sale-2026-09-03-cci-5316/">Vintage Angus Ranch &quot;Carcass Maker&quot; Bull Sale</a> <small>· 239 lots · gross $4,174,250</small></p>
+<p><a href="/sales/vintage-angus-ranch-carcass-maker-bull-sale-2025-09-04-cci-3874/">Vintage Angus Ranch &quot;Carcass Maker&quot; Bull Sale</a> <small>· 254 lots · gross $3,400,500</small></p>
+<p><a href="/sales/vintage-angus-ranch-production-sale-2026-10-10-cci-5339/">Vintage Angus Ranch Production Sale</a> <small>· 124 lots · gross $3,775,000</small></p>
+<p><a href="/sales/vintage-angus-ranch-production-sale-2024-10-12-cci-3057/">Vintage Angus Ranch Production Sale</a> <small>· 118 lots · gross $2,968,500</small></p>
+<p><a href="/sales/vintage-angus-ranch-production-sale-2025-10-11-cci-3882/">Vintage Angus Ranch Production Sale</a> <small>· 129 lots · gross $2,743,000</small></p>
+<p><a href="/sales/wall-street-cattle-co-angus-reduction-sale-2026-05-29-cci-4746/">Wall Street Cattle Co Angus Reduction Sale</a> <small>· 291 lots · gross $1,849,250</small></p>
+<p><a href="/sales/wilks-ranch-angus-fall-sale-2021-2021-10-21-cci-1031/">Wilks Ranch Angus Fall Sale 2021</a> <small>· 272 lots · gross $1,607,550</small></p>
+<p><a href="/sales/wilks-ranch-angus-sale-2019-2019-10-17-cci-227/">Wilks Ranch Angus Sale 2019</a> <small>· 253 lots · gross $1,686,550</small></p>
+<p><a href="/sales/zwt-ranch-fully-loaded-angus-bull-female-sale-2026-11-12-cci-5099/">ZWT Ranch Fully Loaded Angus Bull &amp; Female Sale</a> <small>· 132 lots · gross $1,657,250</small></p>
+<footer><p>Lot Book by Toro Vivo — show-livestock sale records. The record is published; the search product is pre-launch.</p></footer>
+</body>
+</html>

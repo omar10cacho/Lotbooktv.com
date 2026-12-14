@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Public record band for the 100 largest operations in the Lot Book record." />
+<link rel="icon" href="data:," />
+<title>Operation record pages | Lot Book by Toro Vivo — show-livestock sale records</title>
+<style>
+:root{
+  --ink:#121110; --cream:#f3ecdc; --panel:#1e1b17; --panel2:#17140f;
+  --line:#37312a; --plat:#C9CDD2; --red:#b3272f;
+  --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --plat-dim:rgba(201,205,210,.55); --warm:#A99F88;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-size:16px;line-height:1.55}
+a{color:var(--plat)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--plat)}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.92);
+  border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-weight:700;letter-spacing:.12em;
+  font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--plat);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--cream-dim);text-decoration:none;font-size:.8rem;
+  font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+main{padding:44px 0 8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.5vw,3.4rem);
+  line-height:1.08;margin:14px 0 0}
+.lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:64ch;margin:18px 0 0}
+.lede b{color:var(--plat)}
+.rule-red{width:64px;height:3px;background:var(--red);border:0;margin:16px 0 4px}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--plat-dim);
+  color:var(--plat);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.45em .9em;border-radius:999px;
+  background:rgba(18,17,16,.55)}
+section{padding:34px 0 4px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,2.1rem);
+  line-height:1.15;margin:0 0 6px}
+.sec-sub{color:var(--cream-dim);max-width:66ch;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;
+  vertical-align:top}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cream-faint);border-top:0}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tblwrap{border:1px solid var(--line);border-radius:12px;overflow-x:auto;
+  background:var(--panel2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:20px}
+.panel h3{margin:0 0 6px;font-size:.95rem;letter-spacing:.04em}
+.panel p{color:var(--cream-dim);font-size:.92rem;margin:6px 0}
+.statband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--panel2);margin:20px 0 4px}
+.stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--mono);font-weight:700;
+  font-size:clamp(1.2rem,3vw,1.7rem);color:var(--plat);line-height:1.1}
+.stat .l{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cream-dim);margin-top:5px;line-height:1.45}
+@media (max-width:760px){.statband{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}}
+.note{font-size:.84rem;color:var(--cream-faint);margin:10px 2px 0}
+.method{font-size:.9rem;color:var(--cream-dim)}
+.method b{color:var(--cream)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;
+  color:var(--cream-faint);font-size:.84rem}
+footer .fb{font-family:var(--mono);letter-spacing:.1em;color:var(--cream-dim);
+  text-transform:uppercase;font-size:.74rem}
+.crumb{font-family:var(--mono);font-size:.74rem;color:var(--cream-faint);
+  letter-spacing:.06em}
+.crumb a{color:var(--cream-dim)}
+</style>
+</head>
+<body>
+<p class="kicker"><a href="/">Lot Book</a> · <a href="/record/">The Record</a> · <a href="/search/">Search</a> · <a href="/sires/">Sires</a> · <a href="/sales/">Sales</a> · <a href="/operations/">Operations</a></p>
+<h1>Operation record pages</h1>
+<h2>Operations in the record (100)</h2>
+<p><a href="/operations/adam-beck-family-showpigs/">Adam Beck &amp; Family Showpigs</a> <small>· 94 sales · 3091 lots · 2018–2026</small></p>
+<p><a href="/operations/albright-swine-farms/">Albright Swine Farms</a> <small>· 69 sales · 2291 lots · 2018–2026</small></p>
+<p><a href="/operations/autrey-showpigs/">Autrey Showpigs</a> <small>· 49 sales · 1101 lots · 2018–2026</small></p>
+<p><a href="/operations/baade-genetics/">Baade Genetics</a> <small>· 61 sales · 1758 lots · 2018–2026</small></p>
+<p><a href="/operations/beaman-show-stock/">Beaman Show Stock</a> <small>· 83 sales · 2216 lots · 2018–2026</small></p>
+<p><a href="/operations/bill-maccauley/">Bill MacCauley</a> <small>· 30 sales · 1601 lots · 2018–2026</small></p>
+<p><a href="/operations/boling-showpigs/">Boling Showpigs</a> <small>· 61 sales · 1254 lots · 2018–2026</small></p>
+<p><a href="/operations/boyle-farms/">Boyle Farms</a> <small>· 65 sales · 1266 lots · 2018–2026</small></p>
+<p><a href="/operations/brinning-genetics/">Brinning Genetics</a> <small>· 34 sales · 1587 lots · 2018–2026</small></p>
+<p><a href="/operations/c-c-showpigs-ok/">C&amp;C Showpigs (OK)</a> <small>· 43 sales · 1336 lots · 2018–2026</small></p>
+<p><a href="/operations/carol-willoughby-sales-rep/">Carol Willoughby (Sales Rep)</a> <small>· 64 sales · 2580 lots · 2019–2026</small></p>
+<p><a href="/operations/conover-showpigs/">Conover Showpigs</a> <small>· 92 sales · 1648 lots · 2018–2026</small></p>
+<p><a href="/operations/coulson-showpigs/">Coulson Showpigs</a> <small>· 36 sales · 1350 lots · 2018–2026</small></p>
+<p><a href="/operations/creager-family-farm/">Creager Family Farm</a> <small>· 83 sales · 1479 lots · 2018–2026</small></p>
+<p><a href="/operations/danner-livestock/">Danner Livestock</a> <small>· 74 sales · 2416 lots · 2018–2026</small></p>
+<p><a href="/operations/day-family-showpigs/">Day Family Showpigs</a> <small>· 51 sales · 1176 lots · 2018–2026</small></p>
+<p><a href="/operations/decker-showpigs/">Decker Showpigs</a> <small>· 76 sales · 3966 lots · 2018–2026</small></p>
+<p><a href="/operations/diamond-v-genetics/">Diamond V Genetics</a> <small>· 44 sales · 1063 lots · 2018–2026</small></p>
+<p><a href="/operations/donnie-begalka/">Donnie Begalka</a> <small>· 50 sales · 1842 lots · 2018–2026</small></p>
+<p><a href="/operations/doty-club-lambs-philip-doty/">Doty Club Lambs - Philip Doty</a> <small>· 73 sales · 1151 lots · 2018–2026</small></p>
+<p><a href="/operations/eggers-showpigs/">Eggers Showpigs</a> <small>· 72 sales · 2563 lots · 2020–2026</small></p>
+<p><a href="/operations/ellerbrock-club-lambs-13383-e-2000-st-atkinson-il-61235-309-936-7515/">Ellerbrock Club Lambs * 13383 E 2000 St, Atkinson, IL 61235 * 309-936-7515</a> <small>· 3 sales · 1512 lots · 2007–2009</small></p>
+<p><a href="/operations/ellerbrock-club-lambs-brad-and-jeff-ellerbrock/">Ellerbrock Club Lambs -Brad and Jeff Ellerbrock</a> <small>· 108 sales · 4092 lots · 2018–2026</small></p>
+<p><a href="/operations/farnham-farms/">Farnham Farms</a> <small>· 58 sales · 1562 lots · 2018–2026</small></p>
+<p><a href="/operations/final-drive-genetics/">Final Drive Genetics</a> <small>· 90 sales · 2092 lots · 2018–2026</small></p>
+<p><a href="/operations/frontline-genetics/">Frontline Genetics</a> <small>· 36 sales · 1074 lots · 2018–2023</small></p>
+<p><a href="/operations/g-s-swine/">G&amp;S Swine</a> <small>· 95 sales · 2955 lots · 2018–2026</small></p>
+<p><a href="/operations/goss-livestock/">Goss Livestock</a> <small>· 39 sales · 2298 lots · 2018–2026</small></p>
+<p><a href="/operations/gossett-genetics/">Gossett Genetics</a> <small>· 62 sales · 1299 lots · 2018–2026</small></p>
+<p><a href="/operations/hamby-farms/">Hamby Farms</a> <small>· 60 sales · 1509 lots · 2018–2026</small></p>
+<p><a href="/operations/hassebrook-show-lambs-mark-ryan-hassebrook/">Hassebrook Show Lambs - Mark &amp; Ryan Hassebrook</a> <small>· 48 sales · 1536 lots · 2018–2026</small></p>
+<p><a href="/operations/heimer-hampshires/">Heimer Hampshires</a> <small>· 129 sales · 9264 lots · 2018–2026</small></p>
+<p><a href="/operations/hi-point-genetics/">Hi Point Genetics</a> <small>· 43 sales · 1215 lots · 2018–2026</small></p>
+<p><a href="/operations/hill-top-swine-farm-dick-swenson/">Hill Top Swine Farm - Dick Swenson</a> <small>· 45 sales · 1138 lots · 2018–2022</small></p>
+<p><a href="/operations/hilty-showpigs/">Hilty Showpigs</a> <small>· 48 sales · 3164 lots · 2018–2026</small></p>
+<p><a href="/operations/hofschulte-genetics/">Hofschulte Genetics</a> <small>· 127 sales · 3173 lots · 2018–2026</small></p>
+<p><a href="/operations/hoge-livestock/">Hoge Livestock</a> <small>· 48 sales · 1721 lots · 2018–2026</small></p>
+<p><a href="/operations/jd-showpigs/">JD Showpigs</a> <small>· 28 sales · 1666 lots · 2018–2026</small></p>
+<p><a href="/operations/johnson-family-show-stock-billy-christina-johnson/">Johnson Family Show Stock - Billy &amp; Christina Johnson</a> <small>· 136 sales · 1518 lots · 2018–2026</small></p>
+<p><a href="/operations/joostberns-show-pigs/">Joostberns Show Pigs</a> <small>· 81 sales · 1978 lots · 2018–2026</small></p>
+<p><a href="/operations/justin-parke-sales-rep/">Justin Parke (Sales Rep)</a> <small>· 14 sales · 1138 lots · 2020–2025</small></p>
+<p><a href="/operations/kedrick-miller/">Kedrick Miller</a> <small>· 121 sales · 2161 lots · 2018–2025</small></p>
+<p><a href="/operations/kent-brattain-family/">Kent Brattain &amp; Family</a> <small>· 57 sales · 2220 lots · 2018–2026</small></p>
+<p><a href="/operations/keplinger-farms/">Keplinger Farms</a> <small>· 43 sales · 2432 lots · 2018–2026</small></p>
+<p><a href="/operations/knauth-showpigs/">Knauth Showpigs</a> <small>· 80 sales · 3223 lots · 2018–2026</small></p>
+<p><a href="/operations/korb-farms/">Korb Farms</a> <small>· 61 sales · 1780 lots · 2018–2026</small></p>
+<p><a href="/operations/lackey-livestock/">Lackey Livestock</a> <small>· 30 sales · 1243 lots · 2018–2026</small></p>
+<p><a href="/operations/laird-s-premium-blend-genetics/">Laird&#x27;s Premium Blend Genetics</a> <small>· 50 sales · 2469 lots · 2018–2026</small></p>
+<p><a href="/operations/lane-show-pigs/">Lane Show Pigs</a> <small>· 44 sales · 1119 lots · 2018–2026</small></p>
+<p><a href="/operations/levi-wesemann/">Levi Wesemann</a> <small>· 19 sales · 2607 lots · 2022–2026</small></p>
+<p><a href="/operations/lockman-genetics/">Lockman Genetics</a> <small>· 76 sales · 2271 lots · 2018–2026</small></p>
+<p><a href="/operations/mai-family-showpigs/">Mai Family Showpigs</a> <small>· 88 sales · 1953 lots · 2018–2026</small></p>
+<p><a href="/operations/milligan-livestock/">Milligan Livestock</a> <small>· 35 sales · 1221 lots · 2020–2025</small></p>
+<p><a href="/operations/moyer-showpigs-genetic-edge/">Moyer Showpigs / Genetic Edge</a> <small>· 78 sales · 3648 lots · 2018–2026</small></p>
+<p><a href="/operations/natalie-reis/">Natalie Reis</a> <small>· 19 sales · 2787 lots · 2020–2026</small></p>
+<p><a href="/operations/nate-warner-livestock/">Nate Warner Livestock</a> <small>· 44 sales · 1197 lots · 2018–2026</small></p>
+<p><a href="/operations/nathan-haws/">Nathan Haws</a> <small>· 86 sales · 2450 lots · 2018–2026</small></p>
+<p><a href="/operations/national-swine-registry/">National Swine Registry</a> <small>· 35 sales · 1053 lots · 2018–2026</small></p>
+<p><a href="/operations/oklahoma-youth-expo/">Oklahoma Youth Expo</a> <small>· 34 sales · 1304 lots · 2021–2026</small></p>
+<p><a href="/operations/olsen-yorkshires/">Olsen Yorkshires</a> <small>· 83 sales · 2719 lots · 2019–2026</small></p>
+<p><a href="/operations/ott-club-lambs/">Ott Club Lambs</a> <small>· 80 sales · 1254 lots · 2018–2026</small></p>
+<p><a href="/operations/ottenwalter-showpigs/">Ottenwalter Showpigs</a> <small>· 106 sales · 7424 lots · 2018–2026</small></p>
+<p><a href="/operations/pfeiffer-farms/">Pfeiffer Farms</a> <small>· 96 sales · 3047 lots · 2020–2026</small></p>
+<p><a href="/operations/phil-lautner/">Phil Lautner</a> <small>· 46 sales · 1772 lots · 2018–2019</small></p>
+<p><a href="/operations/platt-showpigs/">Platt Showpigs</a> <small>· 139 sales · 3865 lots · 2018–2026</small></p>
+<p><a href="/operations/preston-brian-forsee/">Preston &amp; Brian Forsee</a> <small>· 81 sales · 1284 lots · 2018–2026</small></p>
+<p><a href="/operations/rance-rue/">Rance Rue</a> <small>· 173 sales · 3898 lots · 2019–2026</small></p>
+<p><a href="/operations/real-mccoy-and-malcolm/">Real McCoy and Malcolm</a> <small>· 80 sales · 1968 lots · 2018–2026</small></p>
+<p><a href="/operations/rodibaugh-genetic-team/">Rodibaugh Genetic Team</a> <small>· 32 sales · 1518 lots · 2018–2026</small></p>
+<p><a href="/operations/rw-genetics/">RW Genetics</a> <small>· 68 sales · 2154 lots · 2018–2026</small></p>
+<p><a href="/operations/s-k-showpigs/">S&amp;K Showpigs</a> <small>· 88 sales · 1778 lots · 2020–2026</small></p>
+<p><a href="/operations/sam-scher-showpigs/">Sam Scher Showpigs</a> <small>· 51 sales · 1422 lots · 2018–2026</small></p>
+<p><a href="/operations/sanders-showpigs/">Sanders Showpigs</a> <small>· 76 sales · 1677 lots · 2018–2026</small></p>
+<p><a href="/operations/schaeffer-tice-show-cattle/">Schaeffer Tice Show Cattle</a> <small>· 57 sales · 2176 lots · 2019–2026</small></p>
+<p><a href="/operations/schaffner-showpigs/">Schaffner Showpigs</a> <small>· 41 sales · 1102 lots · 2018–2026</small></p>
+<p><a href="/operations/schwecke-genetics/">Schwecke Genetics</a> <small>· 52 sales · 2271 lots · 2018–2026</small></p>
+<p><a href="/operations/shaffer-s-goldrush/">Shaffer&#x27;s Goldrush</a> <small>· 71 sales · 2936 lots · 2018–2026</small></p>
+<p><a href="/operations/shellhouse-livestock-eric-shellhouse/">Shellhouse Livestock - Eric Shellhouse</a> <small>· 38 sales · 1292 lots · 2019–2024</small></p>
+<p><a href="/operations/sterling-scott/">Sterling Scott</a> <small>· 108 sales · 3475 lots · 2018–2026</small></p>
+<p><a href="/operations/steve-cobb-family/">Steve Cobb &amp; Family</a> <small>· 136 sales · 7335 lots · 2018–2026</small></p>
+<p><a href="/operations/stohlquist-showpigs/">Stohlquist Showpigs</a> <small>· 71 sales · 4464 lots · 2018–2026</small></p>
+<p><a href="/operations/stookey-barn-finds/">Stookey Barn Finds</a> <small>· 65 sales · 3870 lots · 2018–2026</small></p>
+<p><a href="/operations/team-sloan-livestock/">Team Sloan Livestock</a> <small>· 109 sales · 5115 lots · 2018–2026</small></p>
+<p><a href="/operations/the-wendt-group/">The Wendt Group</a> <small>· 19 sales · 1099 lots · 2018–2026</small></p>
+<p><a href="/operations/tko-genetics/">TKO Genetics</a> <small>· 48 sales · 1259 lots · 2018–2026</small></p>
+<p><a href="/operations/todd-family-showpigs/">Todd Family Showpigs</a> <small>· 35 sales · 1317 lots · 2018–2026</small></p>
+<p><a href="/operations/tom-slack/">Tom Slack</a> <small>· 49 sales · 1530 lots · 2018–2026</small></p>
+<p><a href="/operations/tres-amigos-showpigs/">Tres Amigos Showpigs</a> <small>· 46 sales · 1401 lots · 2018–2026</small></p>
+<p><a href="/operations/triggs-showpigs/">Triggs Showpigs</a> <small>· 73 sales · 1276 lots · 2018–2026</small></p>
+<p><a href="/operations/trogdon-showpigs/">Trogdon Showpigs</a> <small>· 46 sales · 1514 lots · 2018–2026</small></p>
+<p><a href="/operations/tru-genetics/">TRU Genetics</a> <small>· 41 sales · 1459 lots · 2021–2026</small></p>
+<p><a href="/operations/w-d-swine-farm/">W-D Swine Farm</a> <small>· 66 sales · 1351 lots · 2018–2026</small></p>
+<p><a href="/operations/warren-bros-genetics/">Warren Bros. Genetics</a> <small>· 97 sales · 3332 lots · 2018–2026</small></p>
+<p><a href="/operations/weisinger-farms/">Weisinger Farms</a> <small>· 46 sales · 2403 lots · 2018–2026</small></p>
+<p><a href="/operations/went-show-goats/">Went Show Goats</a> <small>· 23 sales · 1153 lots · 2021–2026</small></p>
+<p><a href="/operations/wheaton-hampshires/">Wheaton Hampshires</a> <small>· 64 sales · 1558 lots · 2018–2026</small></p>
+<p><a href="/operations/winmor-farms/">WinMor Farms</a> <small>· 87 sales · 1997 lots · 2018–2026</small></p>
+<p><a href="/operations/winter-livestock/">Winter Livestock</a> <small>· 56 sales · 1731 lots · 2019–2026</small></p>
+<p><a href="/operations/wintex-farms/">Wintex Farms</a> <small>· 22 sales · 1130 lots · 2018–2026</small></p>
+<p><a href="/operations/wollerman-show-lambs/">Wollerman Show Lambs</a> <small>· 2 sales · 1186 lots · 2017–2017</small></p>
+<footer><p>Lot Book by Toro Vivo — show-livestock sale records. The record is published; the search product is pre-launch.</p></footer>
+</body>
+</html>
