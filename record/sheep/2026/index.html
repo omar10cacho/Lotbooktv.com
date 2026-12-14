@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Show sheep sale results for 2026 from the Lot Book record — medians, top sires and largest sales, typed and stratum-labelled." />
+<link rel="icon" href="data:," />
+<title>Show sheep sale results in 2026 | Lot Book by Toro Vivo — show-livestock sale records</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Show sheep sale results in 2026", "description": "Show sheep sale results for 2026 from the Lot Book record \u2014 medians, top sires and largest sales, typed and stratum-labelled.", "isPartOf": {"@type": "WebSite", "name": "Lot Book by Toro Vivo \u2014 show-livestock sale records", "url": "https://lotbooktv.com/"}, "publisher": {"@type": "Organization", "name": "Lot Book by Toro Vivo", "url": "https://lotbooktv.com/"}}</script>
+<style>
+:root{
+  --ink:#121110; --cream:#f3ecdc; --panel:#1e1b17; --panel2:#17140f;
+  --line:#37312a; --plat:#C9CDD2; --red:#b3272f;
+  --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --plat-dim:rgba(201,205,210,.55); --warm:#A99F88;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-size:16px;line-height:1.55}
+a{color:var(--plat)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--plat)}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.92);
+  border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-weight:700;letter-spacing:.12em;
+  font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--plat);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--cream-dim);text-decoration:none;font-size:.8rem;
+  font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+main{padding:44px 0 8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.5vw,3.4rem);
+  line-height:1.08;margin:14px 0 0}
+.lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:64ch;margin:18px 0 0}
+.lede b{color:var(--plat)}
+.rule-red{width:64px;height:3px;background:var(--red);border:0;margin:16px 0 4px}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--plat-dim);
+  color:var(--plat);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.45em .9em;border-radius:999px;
+  background:rgba(18,17,16,.55)}
+section{padding:34px 0 4px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,2.1rem);
+  line-height:1.15;margin:0 0 6px}
+.sec-sub{color:var(--cream-dim);max-width:66ch;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;
+  vertical-align:top}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cream-faint);border-top:0}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tblwrap{border:1px solid var(--line);border-radius:12px;overflow-x:auto;
+  background:var(--panel2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:20px}
+.panel h3{margin:0 0 6px;font-size:.95rem;letter-spacing:.04em}
+.panel p{color:var(--cream-dim);font-size:.92rem;margin:6px 0}
+.statband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--panel2);margin:20px 0 4px}
+.stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--mono);font-weight:700;
+  font-size:clamp(1.2rem,3vw,1.7rem);color:var(--plat);line-height:1.1}
+.stat .l{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cream-dim);margin-top:5px;line-height:1.45}
+@media (max-width:760px){.statband{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}}
+.note{font-size:.84rem;color:var(--cream-faint);margin:10px 2px 0}
+.method{font-size:.9rem;color:var(--cream-dim)}
+.method b{color:var(--cream)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;
+  color:var(--cream-faint);font-size:.84rem}
+footer .fb{font-family:var(--mono);letter-spacing:.1em;color:var(--cream-dim);
+  text-transform:uppercase;font-size:.74rem}
+.crumb{font-family:var(--mono);font-size:.74rem;color:var(--cream-faint);
+  letter-spacing:.06em}
+.crumb a{color:var(--cream-dim)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="/">LOT BOOK <span>BY TORO VIVO</span></a>
+<nav class="topnav"><a href="/record/">Record</a><a href="/record/cattle/">Cattle</a><a href="/record/pigs/">Pigs</a><a href="/record/sheep/">Sheep</a><a href="/record/goats/">Goats</a><a href="/sort/">The Sort</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/record/">Record</a> / <a href="/record/sheep/">Sheep</a> / 2026</p>
+<p class="kicker">Season hub · sheep · Lot Book record</p>
+<h1>Show sheep — 2026 season</h1>
+<hr class="rule-red" />
+<div class="lede">Show sheep in 2026: 29 sales captured live and 734 sales in the archive in the Lot Book record, as of 2026-12-13. The two strata are shown separately and never pooled.</div>
+<section><h2>Live capture</h2><div class="statband"><div class="stat"><div class="n">Live-capture sales</div><div class="l">29</div></div><div class="stat"><div class="n">Lots</div><div class="l">532</div></div><div class="stat"><div class="n">Median — final high bid</div><div class="l">$1,225</div></div><div class="stat"><div class="n">High — final high bid</div><div class="l">$10,250</div></div></div><h3 style='margin-top:22px'>Top sires this season — live capture</h3><div class="tblwrap"><table><thead><tr><th class="">Sire</th><th class="num">Typed lots</th></tr></thead><tbody><tr><td><a href="/sires/sheep/chief-2/">CHIEF</a></td><td class="num">16</td></tr><tr><td><a href="/sires/sheep/bottle-baby/">BOTTLE BABY</a></td><td class="num">12</td></tr><tr><td><a href="/sires/sheep/big-city-2/">BIG CITY</a></td><td class="num">11</td></tr><tr><td><a href="/sires/sheep/unicorn-2/">UNICORN</a></td><td class="num">10</td></tr><tr><td>(ADAM FAMILY 24205) BLINDSIDE X STRICTLY X 6096</td><td class="num">10</td></tr><tr><td>HIGH POINT</td><td class="num">9</td></tr><tr><td><a href="/sires/sheep/company-man/">COMPANY MAN</a></td><td class="num">9</td></tr><tr><td><a href="/sires/sheep/gable-2/">GABLE</a></td><td class="num">8</td></tr><tr><td><a href="/sires/sheep/goose-2/">GOOSE</a></td><td class="num">8</td></tr><tr><td><a href="/sires/sheep/wizard-2/">WIZARD</a></td><td class="num">7</td></tr></tbody></table></div><h3 style='margin-top:22px'>Largest sales this season — live capture</h3><div class="tblwrap"><table><thead><tr><th class="">Sale</th><th class="num">Gross</th></tr></thead><tbody><tr><td>Burch Livestock, LLC Presents &quot;The Genetic Opportunity Bred Ewe Sale 2026&quot;</td><td class="num">$197,250</td></tr><tr><td>Hobbs Show Lambs Bred Ewe &amp; Donor Sale - KS</td><td class="num">$79,050</td></tr><tr><td>Ellerbrock Club Lambs Online Bred Ewe Sale - IL</td><td class="num">$66,476</td></tr><tr><td>Double F Club Lambs Online Bred Ewe Sale - KY</td><td class="num">$58,350</td></tr><tr><td>Diamond C Livestock and Diamond C Genetics Harvest Spooktacular Online Sale - KS</td><td class="num">$47,850</td></tr></tbody></table></div></section><section><h2>Show database — archive</h2><div class="statband"><div class="stat"><div class="n">Archive sales</div><div class="l">734</div></div><div class="stat"><div class="n">Lots</div><div class="l">12,087</div></div><div class="stat"><div class="n">Median — reported, per head</div><div class="l">$1,000</div></div><div class="stat"><div class="n">High — reported, per head</div><div class="l">$60,000</div></div></div><h3 style='margin-top:22px'>Top sires this season — archive</h3><div class="tblwrap"><table><thead><tr><th class="">Sire</th><th class="num">Priced lots</th></tr></thead><tbody><tr><td><a href="/sires/sheep/tres-amigos-2/">TRES AMIGOS</a></td><td class="num">147</td></tr><tr><td><a href="/sires/sheep/never-say-never/">NEVER SAY NEVER</a></td><td class="num">102</td></tr><tr><td><a href="/sires/sheep/chief-2/">CHIEF</a></td><td class="num">97</td></tr><tr><td><a href="/sires/sheep/cowboy-capone/">COWBOY CAPONE</a></td><td class="num">89</td></tr><tr><td><a href="/sires/sheep/air-strike/">AIR STRIKE</a></td><td class="num">85</td></tr><tr><td><a href="/sires/sheep/contagious/">CONTAGIOUS</a></td><td class="num">69</td></tr><tr><td><a href="/sires/sheep/thank-me-later-2/">THANK ME LATER</a></td><td class="num">68</td></tr><tr><td><a href="/sires/sheep/war-paint/">WAR PAINT</a></td><td class="num">65</td></tr><tr><td><a href="/sires/sheep/my-town-2/">MY TOWN</a></td><td class="num">65</td></tr><tr><td><a href="/sires/sheep/maccauley-3708-rr/">MACCAULEY 3708 RR</a></td><td class="num">65</td></tr></tbody></table></div><h3 style='margin-top:22px'>Largest sales this season — archive</h3><div class="tblwrap"><table><thead><tr><th class="">Sale</th><th class="num">Gross</th></tr></thead><tbody><tr><td>2026 National Clydesdale Sale ~ LIVE SALE ~ April 25th ~ Springfield, IL</td><td class="num">$977,700</td></tr><tr><td>The Bluegrass Babes Sheep Edition</td><td class="num">$894,550</td></tr><tr><td>Midwest Stud Ram &quot;Breeding Sheep Sale&quot; &quot;Sheep Barn Breeds&quot; June 12 Sedalia, Missouri - 8:00 Central Time</td><td class="num">$621,000</td></tr><tr><td>2026 Midwest Elite Sheep Sale // March 28th // Indianapolis, IN</td><td class="num">$494,700</td></tr><tr><td>2026 Black &amp; White Show and Sale // April 18th // Chickasha, OK</td><td class="num">$494,100</td></tr></tbody></table></div></section>
+</div></main>
+<footer><div class="wrap">
+<p class="fb">Lot Book by Toro Vivo — show-livestock sale records</p>
+<p>These record pages are the Lot Book record, published page by page with the
+evidence behind every number. The Lot Book search product is built, not yet
+launched — nothing on this page implies a searchable product you can use today.
+Prices are observations from the record, typed by kind, not transactions
+Lot Book took part in.</p>
+<p>Page generated 2026-12-13 from the Lot Book record. Figures are
+recomputed from the record at generation time and carry their stratum and
+basis on the page.</p>
+</div></footer>
+</body>
+</html>

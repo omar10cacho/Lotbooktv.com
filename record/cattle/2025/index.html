@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Show cattle sale results for 2025 from the Lot Book record — medians, top sires and largest sales, typed and stratum-labelled." />
+<link rel="icon" href="data:," />
+<title>Show cattle sale results in 2025 | Lot Book by Toro Vivo — show-livestock sale records</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Show cattle sale results in 2025", "description": "Show cattle sale results for 2025 from the Lot Book record \u2014 medians, top sires and largest sales, typed and stratum-labelled.", "isPartOf": {"@type": "WebSite", "name": "Lot Book by Toro Vivo \u2014 show-livestock sale records", "url": "https://lotbooktv.com/"}, "publisher": {"@type": "Organization", "name": "Lot Book by Toro Vivo", "url": "https://lotbooktv.com/"}}</script>
+<style>
+:root{
+  --ink:#121110; --cream:#f3ecdc; --panel:#1e1b17; --panel2:#17140f;
+  --line:#37312a; --plat:#C9CDD2; --red:#b3272f;
+  --cream-dim:rgba(243,236,220,.72); --cream-faint:rgba(243,236,220,.5);
+  --plat-dim:rgba(201,205,210,.55); --warm:#A99F88;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Space Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  font-size:16px;line-height:1.55}
+a{color:var(--plat)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--plat)}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.92);
+  border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-weight:700;letter-spacing:.12em;
+  font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--plat);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--cream-dim);text-decoration:none;font-size:.8rem;
+  font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+main{padding:44px 0 8px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.5vw,3.4rem);
+  line-height:1.08;margin:14px 0 0}
+.lede{font-size:clamp(1.02rem,2.4vw,1.22rem);max-width:64ch;margin:18px 0 0}
+.lede b{color:var(--plat)}
+.rule-red{width:64px;height:3px;background:var(--red);border:0;margin:16px 0 4px}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid var(--plat-dim);
+  color:var(--plat);font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.45em .9em;border-radius:999px;
+  background:rgba(18,17,16,.55)}
+section{padding:34px 0 4px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,3.6vw,2.1rem);
+  line-height:1.15;margin:0 0 6px}
+.sec-sub{color:var(--cream-dim);max-width:66ch;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;
+  vertical-align:top}
+th{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cream-faint);border-top:0}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.tblwrap{border:1px solid var(--line);border-radius:12px;overflow-x:auto;
+  background:var(--panel2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:20px}
+.panel h3{margin:0 0 6px;font-size:.95rem;letter-spacing:.04em}
+.panel p{color:var(--cream-dim);font-size:.92rem;margin:6px 0}
+.statband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  background:var(--panel2);margin:20px 0 4px}
+.stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat .n{font-family:var(--mono);font-weight:700;
+  font-size:clamp(1.2rem,3vw,1.7rem);color:var(--plat);line-height:1.1}
+.stat .l{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cream-dim);margin-top:5px;line-height:1.45}
+@media (max-width:760px){.statband{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}.stat{border-top:1px solid var(--line)}
+  .stat:nth-child(-n+2){border-top:0}}
+.note{font-size:.84rem;color:var(--cream-faint);margin:10px 2px 0}
+.method{font-size:.9rem;color:var(--cream-dim)}
+.method b{color:var(--cream)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;
+  color:var(--cream-faint);font-size:.84rem}
+footer .fb{font-family:var(--mono);letter-spacing:.1em;color:var(--cream-dim);
+  text-transform:uppercase;font-size:.74rem}
+.crumb{font-family:var(--mono);font-size:.74rem;color:var(--cream-faint);
+  letter-spacing:.06em}
+.crumb a{color:var(--cream-dim)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="/">LOT BOOK <span>BY TORO VIVO</span></a>
+<nav class="topnav"><a href="/record/">Record</a><a href="/record/cattle/">Cattle</a><a href="/record/pigs/">Pigs</a><a href="/record/sheep/">Sheep</a><a href="/record/goats/">Goats</a><a href="/sort/">The Sort</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/record/">Record</a> / <a href="/record/cattle/">Cattle</a> / 2025</p>
+<p class="kicker">Season hub · cattle · Lot Book record</p>
+<h1>Show cattle — 2025 season</h1>
+<hr class="rule-red" />
+<div class="lede">Show cattle in 2025: 501 sales captured live and 272 sales in the archive in the Lot Book record, as of 2026-12-13. The two strata are shown separately and never pooled.</div>
+<section><h2>Live capture</h2><div class="statband"><div class="stat"><div class="n">Live-capture sales</div><div class="l">501</div></div><div class="stat"><div class="n">Lots</div><div class="l">24,505</div></div><div class="stat"><div class="n">Median — final high bid</div><div class="l">$2,750</div></div><div class="stat"><div class="n">High — final high bid</div><div class="l">$100,000</div></div></div><h3 style='margin-top:22px'>Top sires this season — live capture</h3><div class="tblwrap"><table><thead><tr><th class="">Sire</th><th class="num">Typed lots</th></tr></thead><tbody><tr><td><a href="/sires/cattle/in-god-we-trust/">IN GOD WE TRUST</a></td><td class="num">64</td></tr><tr><td><a href="/sires/cattle/here-i-am/">HERE I AM</a></td><td class="num">41</td></tr><tr><td><a href="/sires/cattle/how-great-thou-art/">HOW GREAT THOU ART</a></td><td class="num">21</td></tr><tr><td><a href="/sires/cattle/man-among-boys/">MAN AMONG BOYS</a></td><td class="num">9</td></tr><tr><td><a href="/sires/cattle/stability-style-son/">STABILITY (STYLE SON)</a></td><td class="num">7</td></tr><tr><td><a href="/sires/cattle/amazing-grace/">AMAZING GRACE</a></td><td class="num">6</td></tr><tr><td>RANCH WATER</td><td class="num">6</td></tr><tr><td><a href="/sires/cattle/maternal-made/">MATERNAL MADE</a></td><td class="num">5</td></tr><tr><td><a href="/sires/cattle/good-as-it-gets/">GOOD AS IT GETS</a></td><td class="num">5</td></tr><tr><td><a href="/sires/cattle/end-game/">END GAME</a></td><td class="num">5</td></tr></tbody></table></div><h3 style='margin-top:22px'>Largest sales this season — live capture</h3><div class="tblwrap"><table><thead><tr><th class="">Sale</th><th class="num">Gross</th></tr></thead><tbody><tr><td><a href="/sales/circle-f-angus-female-sale-2025-10-04-cci-3972/">Circle F Angus Female Sale</a></td><td class="num">$3,598,000</td></tr><tr><td><a href="/sales/vintage-angus-ranch-carcass-maker-bull-sale-2025-09-04-cci-3874/">Vintage Angus Ranch &quot;Carcass Maker&quot; Bull Sale</a></td><td class="num">$3,400,500</td></tr><tr><td><a href="/sales/national-finals-angus-sale-2025-12-09-cci-4208/">National Finals Angus Sale</a></td><td class="num">$2,847,800</td></tr><tr><td><a href="/sales/65th-stevenson-angus-bull-sale-2025-12-02-cci-4171/">65th Stevenson Angus Bull Sale</a></td><td class="num">$2,752,250</td></tr><tr><td><a href="/sales/vintage-angus-ranch-production-sale-2025-10-11-cci-3882/">Vintage Angus Ranch Production Sale</a></td><td class="num">$2,743,000</td></tr></tbody></table></div></section><section><h2>Show database — archive</h2><div class="statband"><div class="stat"><div class="n">Archive sales</div><div class="l">272</div></div><div class="stat"><div class="n">Lots</div><div class="l">4,377</div></div><div class="stat"><div class="n">Median — reported, per head</div><div class="l">$2,750</div></div><div class="stat"><div class="n">High — reported, per head</div><div class="l">$73,500</div></div></div><h3 style='margin-top:22px'>Top sires this season — archive</h3><div class="tblwrap"><table><thead><tr><th class="">Sire</th><th class="num">Priced lots</th></tr></thead><tbody><tr><td><a href="/sires/cattle/sull-red-knight-2030/">SULL RED KNIGHT 2030</a></td><td class="num">18</td></tr><tr><td><a href="/sires/cattle/sull-red-reward-9321/">SULL RED REWARD 9321</a></td><td class="num">17</td></tr><tr><td><a href="/sires/cattle/cf-trump-x/">CF TRUMP X</a></td><td class="num">16</td></tr><tr><td><a href="/sires/cattle/free-k-kim-hot-commodity/">FREE K-KIM HOT COMMODITY</a></td><td class="num">15</td></tr><tr><td><a href="/sires/cattle/jsf-times-square-120g-et/">JSF TIMES SQUARE 120G ET</a></td><td class="num">14</td></tr><tr><td><a href="/sires/cattle/eighteen-seventy-two/">EIGHTEEN SEVENTY TWO</a></td><td class="num">14</td></tr><tr><td><a href="/sires/cattle/byland-flash-9u106/">BYLAND FLASH 9U106</a></td><td class="num">11</td></tr><tr><td>RBM KEYSTONE H41</td><td class="num">11</td></tr><tr><td><a href="/sires/cattle/ccs-can-t-stop-43j/">CCS CAN&#x27;T STOP 43J</a></td><td class="num">10</td></tr><tr><td><a href="/sires/cattle/csf-evolution-hc/">CSF EVOLUTION HC</a></td><td class="num">9</td></tr></tbody></table></div><h3 style='margin-top:22px'>Largest sales this season — archive</h3><div class="tblwrap"><table><thead><tr><th class="">Sale</th><th class="num">Gross</th></tr></thead><tbody><tr><td>Churchill Cattle Co.</td><td class="num">$414,500</td></tr><tr><td>Schaeffer Tice THE EGG HUNT Fall Born Heifer Calf and Genetic Sale</td><td class="num">$378,502</td></tr><tr><td>Dry Creek Farms</td><td class="num">$332,250</td></tr><tr><td>Big League Genetics</td><td class="num">$329,500</td></tr><tr><td>Pérez Cattle Co.</td><td class="num">$303,750</td></tr></tbody></table></div></section>
+</div></main>
+<footer><div class="wrap">
+<p class="fb">Lot Book by Toro Vivo — show-livestock sale records</p>
+<p>These record pages are the Lot Book record, published page by page with the
+evidence behind every number. The Lot Book search product is built, not yet
+launched — nothing on this page implies a searchable product you can use today.
+Prices are observations from the record, typed by kind, not transactions
+Lot Book took part in.</p>
+<p>Page generated 2026-12-13 from the Lot Book record. Figures are
+recomputed from the record at generation time and carry their stratum and
+basis on the page.</p>
+</div></footer>
+</body>
+</html>
