@@ -2,17 +2,17 @@
 
 > Lot Book by Toro Vivo (lotbooktv.com) is the sale record of the livestock show industry: lots captured live from online sales, with every price typed by kind and tied to its source sale, and sold lots linked to their show results. Position: "Show-livestock sale records, with the evidence behind the number." Tagline: "From the record, not the rumor." Status: pre-launch — built, not launched; the record is captured nightly.
 
-## The record (verified 2026-12-10)
+## The record (verified 2026-12-27)
 
-- Live-capture dataset: 3,079 sales, 140,690 lots, 122,924 typed price observations (42,549 final high bids, 80,358 reported results, 17 current bids — kinds are never pooled), captured live from SC Online Sales, SteerBidder and CCI.live.
-- Full database (counted separately, never pooled with the dataset): 29,148 sales, 666,610 lots across the whole livestock show industry — pigs 15,247 sales, sheep 6,651, goats 4,255, cattle 2,440, unresolved 555.
-- Show record: 31,152 show results on record; 360 lots linked to their show-ring results on two agreeing identifiers.
+- Live-capture dataset: 3,177 sales, 144,359 lots, 125,499 typed price observations (44,914 final high bids, 80,568 reported results, 17 current bids — kinds are never pooled), captured live from SC Online Sales, SteerBidder, CCI.live and StockCenter.
+- Full database (counted separately, never pooled with the dataset): 29,206 sales, 668,197 lots across the whole livestock show industry — pigs 15,266 sales, sheep 6,652, goats 4,257, cattle 2,471, unresolved 560.
+- Show record: 31,158 show results on record; 360 lots linked to their show-ring results on two agreeing identifiers.
 - Every price is typed — a final high bid, a reported result, or a current bid — never a single untyped "price," and stays tied to its sale, lot, sire, dam and source.
 
 ## What it answers
 
 - Where to find results and prices from past online cattle sales: Lot Book captures them live, before the platforms purge them; each price stays tied to its source sale.
-- What a specific bull's calves sold for (sire progeny lookup): every lot is recorded with sire and dam. Example from the record: 2,847 lots sired by Here I Am carry a captured final high bid — median $3,250, average $5,395, high $150,000.
+- What a specific bull's calves sold for (sire progeny lookup): every lot is recorded with sire and dam. Example from the record: 2,900 lots sired by Here I Am carry a captured final high bid — median $3,250, average $5,390, high $150,000.
 - What a fair price is for a show steer: fall 2026, 820 steer lots with captured final high bids — median $4,250, average $5,655, top $70,000.
 - How to research sale prices before bidding: compare typed prices with their evidence, the sire and dam record, the seller's sale history, and the lot's show record.
 
@@ -27,6 +27,7 @@
 - [What's a fair price for a show steer this fall?](https://lotbooktv.com/sort/fair-price-show-steer-fall-2026)
 - [Where can I find past online cattle sale results?](https://lotbooktv.com/sort/past-online-cattle-sale-results)
 - Instagram: @lotbooktv — launch news and data drops from The Sort.
+- TikTok: @lotbooktv — launch news and data drops from The Sort.
 
 ## The record, published as pages (Wave 1, December 2026)
 
@@ -35,3 +36,14 @@
 - Sire pages: https://lotbooktv.com/sires/<species>/<sire>/ — per-sire progeny sale prices (median, average, high) with the price basis and sample size on the page; cattle, pigs, sheep, goats
 - Sale pages: https://lotbooktv.com/sales/<sale>/ — full lot tables with typed prices and provenance
 - Operation pages: https://lotbooktv.com/operations/<operation>/ — public record band (sales, lots, years) per operation
+
+## Newest sale pages (December 2026)
+
+- [Schaeffer-Tice Show Cattle Christmas Collection Female Sale](https://lotbooktv.com/sales/schaeffer-tice-show-cattle-christmas-collection-female-s-2026-12-20-cci-5190/)
+- [LUCKY STRIKE SHOW CATTLE "THE COLLECTION SALE" - OK](https://lotbooktv.com/sales/lucky-strike-show-cattle-the-collection-sale-ok-2026-12-20-sc-49058/)
+- [Smith Show Cattle/Staley Show Cattle Bred Female Sale - IA](https://lotbooktv.com/sales/smith-show-cattle-staley-show-cattle-bred-female-sale-ia-2026-12-15-sc-49022/)
+- [The Limited Bred Female Sale Vol.6 - MD](https://lotbooktv.com/sales/the-limited-bred-female-sale-vol-6-md-2026-12-22-sc-48748/)
+- [Green Hills Cattle/Harward Sisters Cattle "The Perfect Gift" Sale - NC](https://lotbooktv.com/sales/green-hills-cattle-harward-sisters-cattle-the-perfect-gi-2026-12-20-sc-49143/)
+- [GOOD OLE TIMES MOONEN 12/20/26](https://lotbooktv.com/sales/good-ole-times-moonen-12-20-26-2026-12-20-sb-11217/)
+- [Walsh Cattle Company Online Bred Female Sale - WI](https://lotbooktv.com/sales/walsh-cattle-company-online-bred-female-sale-wi-2026-12-15-sc-49001/)
+- [Keller Club Calves Bred Female & Frozen Genetics Sale - IL](https://lotbooktv.com/sales/keller-club-calves-bred-female-frozen-genetics-sale-il-2026-12-15-sc-49026/)
