@@ -15,13 +15,13 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="What&#x27;s a fair price for a show steer this fall?">
 <meta name="twitter:description" content="This fall the typical show steer sold online brought $4,250: 820 steer lots in Lot Book&#x27;s captured fall 2026 record carry a captured final high bid — median $4,250, average $5,655, top $70,000.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#121110;--ink2:#1a1815;--panel:#1e1b17;--cream:#f3ecdc;--dim:#b7ab93;--faint:#8a7f68;--gold:#c69e4a;--red:#b3272f;--line:#37312a}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
 .wrap{max-width:820px;margin:0 auto;padding:0 20px 64px}
-header{padding:44px 0 10px;border-bottom:1px solid var(--line)}
+header.art{padding:44px 0 10px;border-bottom:1px solid var(--line)}
 .kicker{font-family:"Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;color:var(--gold);font-weight:700;margin:0 0 10px}
 .kicker a{color:var(--gold);text-decoration:none}
 h1{font-family:"Playfair Display",Playfair,Georgia,serif;font-weight:700;font-size:2.5rem;line-height:1.13;color:var(--cream);margin:0 0 12px}
@@ -37,6 +37,34 @@ a{color:var(--gold)}
 footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;font-size:.9rem}
 footer p{color:var(--dim)}
 em{color:var(--dim)}
+
+.topbar{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.94);border-bottom:1px solid var(--line)}
+.tb-in{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:"Space Mono",ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.12em;font-size:.86rem;color:var(--cream);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--gold);font-weight:400}
+.topnav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.topnav a{color:var(--dim);text-decoration:none;font-size:.8rem;font-weight:600;padding:10px 9px;border-radius:6px}
+.topnav a:hover{color:var(--cream);background:var(--panel)}
+.mnav{display:none}
+@media (max-width:820px){
+.topnav{display:none!important}
+.tb-in{flex-wrap:nowrap;min-height:52px;gap:12px}
+.mnav{display:block;position:relative;margin-left:auto}
+.mnav summary{list-style:none;cursor:pointer;font-family:"Space Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:7px 16px}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav nav{position:absolute;right:0;top:calc(100% + 10px);background:#1e1b17;border:1px solid #37312a;padding:10px 0;min-width:220px;z-index:60;display:flex;flex-direction:column}
+.mnav nav a{color:#f3ecdc;text-decoration:none;font-family:"Space Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:11px 20px}
+.mnav nav a:hover{color:#c69e4a}
+}
+.more-sort{border-top:1px solid var(--line);margin-top:44px;padding-top:18px}
+.more-sort h2{font-size:1.15rem;margin:0 0 8px}
+.more-sort ul{list-style:none;padding:0;margin:0}
+.more-sort li{margin:4px 0}
+.tblwrap{overflow-x:auto}
+table.tbl{border-collapse:collapse;width:100%;font-size:.92rem;margin:14px 0}
+table.tbl th,table.tbl td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+table.tbl th{font-family:"Space Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+table.tbl td.num,table.tbl th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </style>
 <script type="application/ld+json">
 
@@ -143,8 +171,36 @@ a,nav a,.k,.pill,.kind,td.num,th,.faq h3{color:#C9CDD2}
 </style>
 </head>
 <body>
+<header class="topbar">
+  <div class="tb-in">
+    <a class="brand" href="/">LOT BOOK <span>· BY TORO VIVO</span></a>
+    <nav class="topnav" aria-label="Site">
+      <a href="/lots">The Lots</a>
+      <a href="/wire">The Wire</a>
+      <a href="/lots#market">Top of the Market</a>
+      <a href="/record">The Record</a>
+      <a href="/database">The Database</a>
+      <a href="/database#soldwon">Sold → Won</a>
+      <a href="/sort/">The Sort</a>
+      <a href="/#access">Early Access</a>
+    </nav>
+    <details class="mnav">
+      <summary>Menu</summary>
+      <nav aria-label="Site menu">
+      <a href="/lots">The Lots</a>
+      <a href="/wire">The Wire</a>
+      <a href="/lots#market">Top of the Market</a>
+      <a href="/record">The Record</a>
+      <a href="/database">The Database</a>
+      <a href="/database#soldwon">Sold → Won</a>
+      <a href="/sort/">The Sort</a>
+      <a href="/#access">Early Access</a>
+      </nav>
+    </details>
+  </div>
+</header>
 <div class="wrap">
-<header>
+<header class="art">
 <p class="kicker"><a href="https://lotbooktv.com/">Lot Book · by Toro Vivo</a> — The Sort</p>
 <h1>What&#x27;s a fair price for a show steer this fall?</h1>
 <div class="rule"></div>
@@ -163,10 +219,23 @@ a,nav a,.k,.pill,.kind,td.num,th,.faq h3{color:#C9CDD2}
 <p>Look up what the steer's sire's calves have brought, what the seller's lots brought in past sales, and whether the lot or its family has a show record. Lot Book records all three against the same captured record; public search opens at launch.</p>
 <h2>The record behind this article</h2>
 <p>Fall 2026 steer figures are from Lot Book's live-capture dataset: sales captured live from SC Online Sales, SteerBidder and CCI.live (dataset counted 2026-12-09: 3,079 sales, 140,690 lots, 122,924 typed price observations). The wider Lot Book database (29,148 sales, 666,610 lots) is counted separately and never pooled with the dataset.</p>
-<p><em>Lot Book by Toro Vivo — show-cattle sale records, with the evidence behind the number. From the record, not the rumor. Pre-launch: built, not launched.</em></p>
+<p><em>Lot Book by Toro Vivo — show-livestock sale records, with the evidence behind the number. From the record, not the rumor. Pre-launch: built, not launched.</em></p>
 </main>
+<section class="more-sort">
+<h2>More from The Sort</h2>
+<ul>
+<li><a href="/sort/how-great-thou-art-semen">What does How Great Thou Art semen sell for?</a></li>
+<li><a href="/sort/bred-females-december-2026">What did bred females sell for in December 2026?</a></li>
+<li><a href="/sort/how-much-do-top-show-steers-sell-for">How much do top show steers sell for at online auctions?</a></li>
+<li><a href="/sort/what-does-a-sale-average-include">When a sale reports an average price, what does that average include?</a></li>
+<li><a href="/sort/research-show-cattle-prices-before-bidding">What’s the best way to research show cattle sale prices before bidding?</a></li>
+<li><a href="/sort/here-i-am-calves-sold-for">What did Here I Am calves sell for?</a></li>
+<li><a href="/sort/past-online-cattle-sale-results">Where can I find past online cattle sale results?</a></li>
+<li><a href="/sort/">All of The Sort</a></li>
+</ul>
+</section>
 <footer>
-<p><a href="https://lotbooktv.com/">Lot Book by Toro Vivo</a> · Show-cattle sale records, with the evidence behind the number. From the record, not the rumor.</p>
+<p><a href="https://lotbooktv.com/">Lot Book by Toro Vivo</a> · Show-livestock sale records, with the evidence behind the number. From the record, not the rumor.</p>
 <p>Follow <a href="https://www.instagram.com/lotbooktv">@lotbooktv</a> for launch and the next data drop from The Sort.</p>
 </footer>
 </div>
