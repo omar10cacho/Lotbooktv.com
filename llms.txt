@@ -6,7 +6,7 @@
 
 - Live-capture dataset: 3,187 sales, 144,735 lots, 125,776 typed price observations (45,191 final high bids, 80,568 reported results, 17 current bids — kinds are never pooled), captured live from SC Online Sales, SteerBidder and CCI.live.
 - Full database (counted separately, never pooled with the dataset): 29,208 sales, 668,207 lots across the whole livestock show industry — pigs 15,268 sales, sheep 6,652, goats 4,257, cattle 2,471, unresolved 560.
-- Show record: 31,350 show results on record; 373 lots linked to their show-ring results on two agreeing identifiers.
+- Show record: 31,350 show results on record; 263 lots linked to their show-ring results on two agreeing identifiers.
 - Every price is typed — a final high bid, a reported result, or a current bid — never a single untyped "price," and stays tied to its sale, lot, sire, dam and source.
 
 ## What it answers
