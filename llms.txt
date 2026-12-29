@@ -2,11 +2,11 @@
 
 > Lot Book by Toro Vivo (lotbooktv.com) is the sale record of the livestock show industry: lots captured live from online sales, with every price typed by kind and tied to its source sale, and sold lots linked to their show results. Position: "Show-livestock sale records, with the evidence behind the number." Tagline: "From the record, not the rumor." Status: pre-launch — built, not launched; the record is captured nightly.
 
-## The record (verified 2026-12-27)
+## The record (verified 2026-12-29)
 
-- Live-capture dataset: 3,177 sales, 144,359 lots, 125,499 typed price observations (44,914 final high bids, 80,568 reported results, 17 current bids — kinds are never pooled), captured live from SC Online Sales, SteerBidder, CCI.live and StockCenter.
-- Full database (counted separately, never pooled with the dataset): 29,206 sales, 668,197 lots across the whole livestock show industry — pigs 15,266 sales, sheep 6,652, goats 4,257, cattle 2,471, unresolved 560.
-- Show record: 31,158 show results on record; 360 lots linked to their show-ring results on two agreeing identifiers.
+- Live-capture dataset: 3,187 sales, 144,735 lots, 125,776 typed price observations (45,191 final high bids, 80,568 reported results, 17 current bids — kinds are never pooled), captured live from SC Online Sales, SteerBidder and CCI.live.
+- Full database (counted separately, never pooled with the dataset): 29,208 sales, 668,207 lots across the whole livestock show industry — pigs 15,268 sales, sheep 6,652, goats 4,257, cattle 2,471, unresolved 560.
+- Show record: 31,350 show results on record; 373 lots linked to their show-ring results on two agreeing identifiers.
 - Every price is typed — a final high bid, a reported result, or a current bid — never a single untyped "price," and stays tied to its sale, lot, sire, dam and source.
 
 ## What it answers
@@ -31,6 +31,7 @@
 - [How much do top show steers sell for at online auctions?](https://lotbooktv.com/sort/how-much-do-top-show-steers-sell-for)
 - [When a sale reports an average price, what does that average include?](https://lotbooktv.com/sort/what-does-a-sale-average-include)
 - [What’s the best way to research show cattle sale prices before bidding?](https://lotbooktv.com/sort/research-show-cattle-prices-before-bidding)
+- [What happens to online sale results after a sale ends?](https://lotbooktv.com/sort/what-happens-to-online-sale-results-after-a-sale-ends)
 - Instagram: @lotbooktv — launch news and data drops from The Sort.
 - TikTok: @lotbooktv — launch news and data drops from The Sort.
 
