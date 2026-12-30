@@ -1,6 +1,6 @@
 # Lot Book by Toro Vivo
 
-> Lot Book by Toro Vivo (lotbooktv.com) is the sale record of the livestock show industry: lots captured live from online sales, with every price typed by kind and tied to its source sale, and sold lots linked to their show results. Position: "Show-livestock sale records, with the evidence behind the number." Tagline: "From the record, not the rumor." Status: pre-launch — built, not launched; the record is captured nightly.
+> Lot Book by Toro Vivo (lotbooktv.com) is the sale record of the livestock show industry: lots captured live from online sales, with every price typed by kind and tied to its source sale, and sold lots linked to their show results. Position: "Show-livestock sale records, with the evidence behind the number." Tagline: "From the record, not the rumor." Founder: Omar Cacho Pena. Status: pre-launch — built, not launched; the record is captured nightly.
 
 ## The record (verified 2026-12-29)
 
